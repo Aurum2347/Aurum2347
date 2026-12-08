@@ -1,0 +1,114 @@
+/* ===== Шрифты ===== */
+@font-face {
+    font-family: 'MinecraftTitle';
+    src: url('../fonts/minecrafttitle.woff2') format('woff2'),
+         url('../fonts/minecrafttitle.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'MinecraftText';
+    src: url('../fonts/minecrafttext.woff2') format('woff2'),
+         url('../fonts/minecrafttext.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ===== Дизайн-токены ===== */
+:root {
+    /* фоны */
+    --bg-primary: #0e0e0e;
+    --bg-secondary: #181818;
+    --bg-card: #1f1f1f;
+    --bg-header: #0a0a0a;
+    --bg-modal: #161616;
+    --bg-panel: #1b1b1b;
+    --bg-slot: #262626;
+
+    /* кнопки: тёмные оттенки под белый текст (AA ≥ 4.5:1) */
+    --mc-green: #4E7A2A;
+    --mc-green-light: #7FB24A;
+    --mc-green-dark: #2E4B17;
+    --mc-green-hover: #53812E;
+    --mc-purple: #655499;
+    --mc-purple-light: #9d8fc9;
+    --mc-purple-dark: #3f3466;
+    --mc-purple-hover: #6f5ea6;
+    --mc-blue: #2D6BA5;
+    --mc-blue-light: #5AA3E0;
+    --mc-blue-dark: #1C4670;
+    --mc-blue-hover: #3477b5;
+    --mc-gray: #5a5a5a;
+    --mc-gray-light: #888888;
+    --mc-gray-dark: #333333;
+    --mc-gray-hover: #666666;
+    /* камень: серые кнопки-иконки и «каменные» кнопки */
+    --stone: #3b3b3b;
+    --stone-light: #6a6a6a;
+    --stone-dark: #1c1c1c;
+    --mc-danger: #932c2b;
+    --mc-danger-light: #b8403e;
+    --mc-danger-dark: #6b1f1e;
+    --mc-tg: #2AABEE;
+    --mc-tg-light: #5BC0F5;
+    --mc-tg-dark: #1E88C7;
+    --mc-forest: #4A6741;
+    --mc-forest-light: #6B8E6B;
+    --mc-forest-dark: #2D4228;
+    --mc-forest-hover: #5B7C5A;
+
+    /* текст */
+    --text-primary: #FFFFFF;
+    --text-secondary: #9a9a9a;
+    --text-muted: #a0a0a0;
+    --text-gold: #FFFF55;
+    --text-aqua: #55FFFF;
+    --text-lore: #AAAAAA;
+    --text-purple: #c3b7de;
+    --text-dim: #b0b0b0;
+
+    /* рамки и фаски */
+    --border-color: #2a2a2a;
+    --border-light: #3a3a3a;
+    /* чёрный: пиксельные кромки, кольца фокуса, фон видео */
+    --black: #000;
+    --bevel-light: rgba(255, 255, 255, 0.14);
+    --bevel-dark: rgba(0, 0, 0, 0.55);
+    --bevel: inset 2px 2px 0 var(--bevel-light), inset -2px -2px 0 var(--bevel-dark);
+    --bevel-in: inset 2px 2px 0 var(--bevel-dark), inset -2px -2px 0 var(--bevel-light);
+    --drop: 0 4px 0 rgba(0, 0, 0, 0.35);
+
+    /* тултип «как у предмета» */
+    --tip-bg: rgba(20, 15, 26, 0.95);
+    --tip-border-top: #6b5aa6;
+    --tip-border-bottom: #3a3060;
+
+    /* плавность: одна кривая для всех переходов */
+    --ease: cubic-bezier(.2, .8, .2, 1);
+    --ease-out: cubic-bezier(.16, 1, .3, 1);
+
+    /* отступы */
+    --sp-1: 4px;
+    --sp-2: 8px;
+    --sp-3: 12px;
+    --sp-4: 16px;
+    --sp-5: 24px;
+    --sp-6: 32px;
+    --sp-7: 48px;
+    --page-max: 1600px;
+    --page-pad: clamp(12px, 3vw, 40px);
+
+    /* шрифты */
+    --font-title: 'MinecraftTitle', 'MinecraftText', sans-serif;
+    --font-pixel: 'MinecraftText', 'Segoe UI', sans-serif;
+    --font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    --header-h: 60px;
+    --focus: #FFFF55;
+}
+/* на телефоне шапка 56px: токен совпадает с ней ещё до JS (без сдвига героя) */
+@media (max-width: 600px) {
+    :root { --header-h: 56px; }
+}

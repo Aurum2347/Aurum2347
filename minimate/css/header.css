@@ -1,0 +1,222 @@
+/* ===== Шапка ===== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px;
+    height: 60px;
+    padding: 0 var(--page-pad);
+    background: rgba(10, 10, 10, 0.88);
+    backdrop-filter: blur(12px) saturate(1.2);
+    -webkit-backdrop-filter: blur(12px) saturate(1.2);
+    border-bottom: 3px solid var(--black);
+    box-shadow: inset 0 -1px 0 var(--border-color), 0 4px 0 rgba(0, 0, 0, 0.25);
+}
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-primary);
+    text-decoration: none;
+    min-width: 0;
+}
+.brand-name {
+    font-family: var(--font-title);
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 0 var(--border-light), 3px 3px 0 var(--black);
+}
+
+/* поиск: поле в духе текстового поля Minecraft */
+.search-container {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    justify-self: center;
+}
+.search-input {
+    width: 100%;
+    height: 40px;
+    padding: 0 40px 0 38px;
+    font-family: var(--font-pixel);
+    font-size: 14px;
+    color: var(--text-primary);
+    background: var(--black);
+    border: 2px solid #8a8a8a;
+    border-radius: 0;
+    box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.06);
+    transition: border-color .15s var(--ease);
+    -webkit-appearance: none;
+    appearance: none;
+}
+.search-input::placeholder { color: #8f8f8f; opacity: 1; }
+.search-input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+@media (hover: hover) { .search-input:hover { border-color: var(--text-dim); } }
+/* поле: вместо внешней рамки жёлтая кромка самого поля (тот же цвет фокуса) */
+.search-input:focus {
+    outline: none;
+    border-color: var(--focus);
+    box-shadow: 0 0 0 2px var(--black), inset 2px 2px 0 rgba(255, 255, 255, 0.06);
+}
+.search-icon {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    width: 18px;
+    height: 18px;
+    transform: translateY(-50%);
+    fill: #8f8f8f;
+    pointer-events: none;
+}
+.search-kbd {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    min-width: 22px;
+    padding: 0 6px;
+    font-family: var(--font-pixel);
+    font-size: 12px;
+    line-height: 20px;
+    text-align: center;
+    color: var(--text-dim);
+    background: var(--bg-slot);
+    box-shadow: var(--bevel);
+    pointer-events: none;
+}
+.search-input:focus ~ .search-kbd { display: none; }
+.search-container:has(.search-clear.visible) .search-kbd { display: none; }
+@media (hover: none) { .search-kbd { display: none; } }
+.search-clear {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+.search-clear.visible { display: flex; }
+.search-clear svg { width: 18px; height: 18px; fill: var(--text-dim); }
+@media (hover: hover) { .search-clear:hover svg { fill: var(--text-primary); } }
+
+/* правая часть */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.icon-btn,
+.lang-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 40px;
+    min-width: 40px;
+    padding: 0 8px;
+    color: #e0e0e0;
+    font-family: var(--font-pixel);
+    font-size: 13px;
+    text-decoration: none;
+    background: #2b2b2b;
+    border: 2px solid var(--black);
+    box-shadow: var(--bevel);
+    cursor: pointer;
+}
+.icon-btn svg,
+.lang-btn svg { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
+.lang-btn .lang-arrow { width: 16px; height: 16px; transition: transform .25s var(--ease); }
+.lang-btn.open .lang-arrow { transform: rotate(180deg); }
+.icon-btn.muted { color: #8f8f8f; }
+.icon-btn:active,
+.lang-btn:active { box-shadow: var(--bevel-in); }
+@media (hover: hover) {
+    .icon-btn:hover,
+    .lang-btn:hover { background: #383838; color: var(--text-primary); }
+}
+.header-tg { height: 40px; min-height: 40px; }
+
+/* выпадающие панели (язык; сортировка использует те же правила) */
+.lang-switcher { position: relative; }
+.lang-dropdown,
+.sort-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    z-index: 1100;
+    padding: 4px;
+    background: var(--tip-bg);
+    border: 2px solid var(--tip-border-top);
+    border-bottom-color: var(--tip-border-bottom);
+    border-right-color: var(--tip-border-bottom);
+    box-shadow: 0 0 0 2px var(--black), 0 8px 0 rgba(0, 0, 0, 0.35);
+}
+.lang-dropdown { min-width: 180px; }
+/* плавное раскрытие меню */
+.lang-dropdown:not([hidden]),
+.sort-dropdown-menu:not([hidden]) { animation: dropIn .22s var(--ease-out); }
+@keyframes dropIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: none; }
+}
+.lang-option,
+.sort-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-family: var(--font-pixel);
+    font-size: 13px;
+    text-align: left;
+    color: #e0e0e0;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+.lang-option svg,
+.sort-option svg { width: 16px; height: 16px; fill: var(--text-aqua); visibility: hidden; flex-shrink: 0; }
+.lang-option.active,
+.sort-option.active { color: var(--text-aqua); }
+.lang-option.active svg,
+.sort-option.active svg { visibility: visible; }
+.lang-option:focus-visible,
+.sort-option:focus-visible { outline-offset: -3px; box-shadow: none; }
+@media (hover: hover) {
+    .lang-option:hover,
+    .sort-option:hover { background: color-mix(in srgb, var(--tip-border-top) 24%, transparent); color: var(--text-primary); }
+}
+
+/* ===== Шапка на планшетах и телефонах: одна компактная строка ===== */
+@media (max-width: 1023px) {
+    .header-tg-text { display: none; }
+    .header-tg { padding: 6px 10px; }
+}
+@media (max-width: 760px) {
+    .brand { display: none; }
+}
+@media (max-width: 600px) {
+    .header { height: 56px; gap: 8px; padding: 0 12px; }
+    .header-ext { display: none; }
+    .header-right { gap: 6px; }
+    .search-input { height: 38px; font-size: 16px; padding-left: 34px; }
+    .search-icon { left: 9px; }
+    .icon-btn, .lang-btn { height: 38px; min-width: 38px; padding: 0 6px; }
+    .lang-btn .lang-arrow { display: none; }
+}
+@media (max-width: 359px) {
+    .lang-btn > svg:first-child { display: none; }
+}

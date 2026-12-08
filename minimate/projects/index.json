@@ -1,6 +1,80 @@
 {
- "generatedAt": "2026-10-24T22:48:17Z",
+ "generatedAt": "2026-12-08T20:23:34Z",
  "projects": [
+  {
+   "id": "between-snowflakes",
+   "name": {
+    "ru": "Между снежинками",
+    "en": "Between Snowflakes"
+   },
+   "description": {
+    "ru": "Зимний рендер, вдохновлённый атмосферой новогодних праздников. Заснеженный лес, мягкое свечение и холодные оттенки передают спокойствие зимней ночи.",
+    "en": "A winter render inspired by the holiday season. A snow-covered forest, soft glow, and cool colors capture the peaceful atmosphere of a winter night."
+   },
+   "type": "render",
+   "date": "2026-11-21",
+   "weight": "2.1 MB",
+   "totalBytes": 2189569,
+   "hasVideo": false,
+   "preview": "projects/between-snowflakes/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
+   "download": {
+    "kind": "none",
+    "reason": "lost"
+   },
+   "gallery": [
+    {
+     "type": "image",
+     "src": "projects/between-snowflakes/gallery/арт.png",
+     "view": "projects/between-snowflakes/_m/арт.webp",
+     "thumb": "projects/between-snowflakes/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 2189569,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 219128
+    }
+   ]
+  },
+  {
+   "id": "beyond-gravity",
+   "name": {
+    "ru": "Вне гравитации",
+    "en": "Beyond Gravity"
+   },
+   "description": {
+    "ru": "Яркий и лёгкий рендер с моим другом, художником MisterAnx. Пастельные оттенки и ощущение невесомости создают атмосферу свободы.",
+    "en": "A bright and playful render featuring my friend and artist, MisterAnx. Pastel colors and a sense of weightlessness create a feeling of freedom."
+   },
+   "type": "render",
+   "date": "2026-10-27",
+   "weight": "945.7 KB",
+   "totalBytes": 968398,
+   "hasVideo": false,
+   "preview": "projects/beyond-gravity/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
+   "download": {
+    "kind": "none",
+    "reason": "lost"
+   },
+   "gallery": [
+    {
+     "type": "image",
+     "src": "projects/beyond-gravity/gallery/арт.png",
+     "view": "projects/beyond-gravity/_m/арт.webp",
+     "thumb": "projects/beyond-gravity/_m/арт.thumb.webp",
+     "w": 1280,
+     "h": 1280,
+     "bytes": 968398,
+     "viewW": 1280,
+     "viewH": 1280,
+     "viewBytes": 71866
+    }
+   ]
+  },
   {
    "id": "bread-evening",
    "name": {
@@ -14,8 +88,11 @@
    "type": "render",
    "date": "2026-08-08",
    "weight": "1.4 MB",
+   "totalBytes": 1448613,
    "hasVideo": false,
    "preview": "projects/bread-evening/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -25,7 +102,13 @@
      "type": "image",
      "src": "projects/bread-evening/gallery/арт.png",
      "view": "projects/bread-evening/_m/арт.webp",
-     "thumb": "projects/bread-evening/_m/арт.thumb.webp"
+     "thumb": "projects/bread-evening/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1448613,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 139666
     }
    ]
   },
@@ -42,8 +125,11 @@
    "type": "render",
    "date": "2025-12-28",
    "weight": "1.4 MB",
+   "totalBytes": 3379900,
    "hasVideo": false,
    "preview": "projects/campfire-cave-rest/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -53,13 +139,25 @@
      "type": "image",
      "src": "projects/campfire-cave-rest/gallery/арт2.png",
      "view": "projects/campfire-cave-rest/_m/арт2.webp",
-     "thumb": "projects/campfire-cave-rest/_m/арт2.thumb.webp"
+     "thumb": "projects/campfire-cave-rest/_m/арт2.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1913010,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 145398
     },
     {
      "type": "image",
      "src": "projects/campfire-cave-rest/gallery/арт.png",
      "view": "projects/campfire-cave-rest/_m/арт.webp",
-     "thumb": "projects/campfire-cave-rest/_m/арт.thumb.webp"
+     "thumb": "projects/campfire-cave-rest/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1466890,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 114980
     }
    ]
   },
@@ -76,8 +174,11 @@
    "type": "render",
    "date": "2025-06-28",
    "weight": "1.8 MB",
+   "totalBytes": 1986930,
    "hasVideo": false,
    "preview": "projects/chef-cooking-chicken/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -87,13 +188,74 @@
      "type": "image",
      "src": "projects/chef-cooking-chicken/gallery/арт (4).png",
      "view": "projects/chef-cooking-chicken/_m/арт (4).webp",
-     "thumb": "projects/chef-cooking-chicken/_m/арт (4).thumb.webp"
+     "thumb": "projects/chef-cooking-chicken/_m/арт (4).thumb.webp",
+     "w": 2560,
+     "h": 1440,
+     "bytes": 1930001,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 151212
     },
     {
      "type": "image",
      "src": "projects/chef-cooking-chicken/gallery/istockphoto-488502263-170667a.jpg",
      "view": "projects/chef-cooking-chicken/_m/istockphoto-488502263-170667a.webp",
-     "thumb": "projects/chef-cooking-chicken/_m/istockphoto-488502263-170667a.thumb.webp"
+     "thumb": "projects/chef-cooking-chicken/_m/istockphoto-488502263-170667a.thumb.webp",
+     "w": 507,
+     "h": 338,
+     "bytes": 56929,
+     "viewW": 507,
+     "viewH": 338,
+     "viewBytes": 20056
+    }
+   ]
+  },
+  {
+   "id": "crimson-crown",
+   "name": {
+    "ru": "Багровая корона",
+    "en": "Crimson Crown"
+   },
+   "description": {
+    "ru": "Портрет коронованного персонажа в глубоких винных оттенках. Минималистичная композиция и контрастное освещение подчёркивают его образ.",
+    "en": "A portrait of a crowned character set against deep burgundy tones. Minimalist composition and contrasting lighting emphasize the character's presence."
+   },
+   "type": "render",
+   "date": "2026-11-08",
+   "weight": "698.5 KB",
+   "totalBytes": 1490217,
+   "hasVideo": false,
+   "preview": "projects/crimson-crown/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
+   "download": {
+    "kind": "none",
+    "reason": "lost"
+   },
+   "gallery": [
+    {
+     "type": "image",
+     "src": "projects/crimson-crown/gallery/арт.png",
+     "view": "projects/crimson-crown/_m/арт.webp",
+     "thumb": "projects/crimson-crown/_m/арт.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 715294,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 42098
+    },
+    {
+     "type": "image",
+     "src": "projects/crimson-crown/gallery/арт2.png",
+     "view": "projects/crimson-crown/_m/арт2.webp",
+     "thumb": "projects/crimson-crown/_m/арт2.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 774923,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 43116
     }
    ]
   },
@@ -110,8 +272,11 @@
    "type": "render",
    "date": "2026-10-21",
    "weight": "839.2 KB",
+   "totalBytes": 3676889,
    "hasVideo": false,
    "preview": "projects/dark-meeting/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -121,25 +286,49 @@
      "type": "image",
      "src": "projects/dark-meeting/gallery/4.png",
      "view": "projects/dark-meeting/_m/4.webp",
-     "thumb": "projects/dark-meeting/_m/4.thumb.webp"
+     "thumb": "projects/dark-meeting/_m/4.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 859391,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 54126
     },
     {
      "type": "image",
      "src": "projects/dark-meeting/gallery/3.png",
      "view": "projects/dark-meeting/_m/3.webp",
-     "thumb": "projects/dark-meeting/_m/3.thumb.webp"
+     "thumb": "projects/dark-meeting/_m/3.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 921086,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 55912
     },
     {
      "type": "image",
      "src": "projects/dark-meeting/gallery/2.png",
      "view": "projects/dark-meeting/_m/2.webp",
-     "thumb": "projects/dark-meeting/_m/2.thumb.webp"
+     "thumb": "projects/dark-meeting/_m/2.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 947923,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 56606
     },
     {
      "type": "image",
      "src": "projects/dark-meeting/gallery/1.png",
      "view": "projects/dark-meeting/_m/1.webp",
-     "thumb": "projects/dark-meeting/_m/1.thumb.webp"
+     "thumb": "projects/dark-meeting/_m/1.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 948489,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 56350
     }
    ]
   },
@@ -156,8 +345,11 @@
    "type": "render",
    "date": "2026-10-15",
    "weight": "364.9 KB",
+   "totalBytes": 373607,
    "hasVideo": false,
    "preview": "projects/dark-purple-avatar/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -167,15 +359,58 @@
      "type": "image",
      "src": "projects/dark-purple-avatar/gallery/арт.png",
      "view": "projects/dark-purple-avatar/_m/арт.webp",
-     "thumb": "projects/dark-purple-avatar/_m/арт.thumb.webp"
+     "thumb": "projects/dark-purple-avatar/_m/арт.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 373607,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 21026
+    }
+   ]
+  },
+  {
+   "id": "december-evenings",
+   "name": {
+    "ru": "Декабрьские вечера",
+    "en": "December Evenings"
+   },
+   "description": {
+    "ru": "Два новогодних заказа, объединённых одной сценой. Разные персонажи, но одна и та же уютная атмосфера зимнего вечера.",
+    "en": "Two holiday commissions brought together by a shared scene. Different characters, yet the same cozy atmosphere of a winter evening."
+   },
+   "type": "render",
+   "date": "2026-11-06",
+   "weight": "830 KB",
+   "totalBytes": 849900,
+   "hasVideo": false,
+   "preview": "projects/december-evenings/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
+   "download": {
+    "kind": "none",
+    "reason": "lost"
+   },
+   "gallery": [
+    {
+     "type": "image",
+     "src": "projects/december-evenings/gallery/арт.png",
+     "view": "projects/december-evenings/_m/арт.webp",
+     "thumb": "projects/december-evenings/_m/арт.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 849900,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 59354
     }
    ]
   },
   {
    "id": "deep-night",
    "name": {
-    "ru": "Deep Night",
-    "en": "Глубокая ночь"
+    "ru": "Глубокая ночь",
+    "en": "Deep Night"
    },
    "description": {
     "ru": "Атмосферный ночной рендер. Стив стоит на вершине скалы в глубокой пещере, освещая пространство факелом. Над ним сияет квадратная луна и рассыпаны звезды, создавая контраст со темными каменными стенами.",
@@ -184,8 +419,11 @@
    "type": "render",
    "date": "2026-08-01",
    "weight": "1.4 MB",
+   "totalBytes": 3111914,
    "hasVideo": false,
    "preview": "projects/deep-night/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -195,13 +433,25 @@
      "type": "image",
      "src": "projects/deep-night/gallery/арт2.png",
      "view": "projects/deep-night/_m/арт2.webp",
-     "thumb": "projects/deep-night/_m/арт2.thumb.webp"
+     "thumb": "projects/deep-night/_m/арт2.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1463791,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 132602
     },
     {
      "type": "image",
      "src": "projects/deep-night/gallery/арт.png",
      "view": "projects/deep-night/_m/арт.webp",
-     "thumb": "projects/deep-night/_m/арт.thumb.webp"
+     "thumb": "projects/deep-night/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1648123,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 129140
     }
    ]
   },
@@ -218,8 +468,11 @@
    "type": "render",
    "date": "2024-08-18",
    "weight": "1.6 MB",
+   "totalBytes": 1639262,
    "hasVideo": false,
    "preview": "projects/desert-showdown/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 370,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -229,7 +482,13 @@
      "type": "image",
      "src": "projects/desert-showdown/gallery/арт (53).png",
      "view": "projects/desert-showdown/_m/арт (53).webp",
-     "thumb": "projects/desert-showdown/_m/арт (53).thumb.webp"
+     "thumb": "projects/desert-showdown/_m/арт (53).thumb.webp",
+     "w": 1920,
+     "h": 888,
+     "bytes": 1639262,
+     "viewW": 1920,
+     "viewH": 888,
+     "viewBytes": 216178
     }
    ]
   },
@@ -246,8 +505,11 @@
    "type": "render",
    "date": "2026-10-21",
    "weight": "899.7 KB",
+   "totalBytes": 2261102,
    "hasVideo": false,
    "preview": "projects/diamond-holder-set/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -257,13 +519,25 @@
      "type": "image",
      "src": "projects/diamond-holder-set/gallery/tt14.png",
      "view": "projects/diamond-holder-set/_m/tt14.webp",
-     "thumb": "projects/diamond-holder-set/_m/tt14.thumb.webp"
+     "thumb": "projects/diamond-holder-set/_m/tt14.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 921259,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 55300
     },
     {
      "type": "image",
      "src": "projects/diamond-holder-set/gallery/банер.png",
      "view": "projects/diamond-holder-set/_m/банер.webp",
-     "thumb": "projects/diamond-holder-set/_m/банер.thumb.webp"
+     "thumb": "projects/diamond-holder-set/_m/банер.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1339843,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 71296
     }
    ]
   },
@@ -280,8 +554,11 @@
    "type": "render",
    "date": "2026-10-11",
    "weight": "1.8 MB",
+   "totalBytes": 1838497,
    "hasVideo": false,
    "preview": "projects/dock-rest/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -291,7 +568,13 @@
      "type": "image",
      "src": "projects/dock-rest/gallery/New Project.png",
      "view": "projects/dock-rest/_m/New Project.webp",
-     "thumb": "projects/dock-rest/_m/New Project.thumb.webp"
+     "thumb": "projects/dock-rest/_m/New Project.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1838497,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 130008
     }
    ]
   },
@@ -308,8 +591,11 @@
    "type": "render",
    "date": "2024-12-17",
    "weight": "538.5 KB",
+   "totalBytes": 551373,
    "hasVideo": false,
    "preview": "projects/face-your-fear/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 757,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -319,7 +605,13 @@
      "type": "image",
      "src": "projects/face-your-fear/gallery/Арт (41).png",
      "view": "projects/face-your-fear/_m/Арт (41).webp",
-     "thumb": "projects/face-your-fear/_m/Арт (41).thumb.webp"
+     "thumb": "projects/face-your-fear/_m/Арт (41).thumb.webp",
+     "w": 1071,
+     "h": 1014,
+     "bytes": 551373,
+     "viewW": 1071,
+     "viewH": 1014,
+     "viewBytes": 56488
     }
    ]
   },
@@ -336,8 +628,11 @@
    "type": "render",
    "date": "2026-09-08",
    "weight": "982.5 KB",
+   "totalBytes": 2258176,
    "hasVideo": false,
    "preview": "projects/friend-skin-render/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 570,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -347,13 +642,25 @@
      "type": "image",
      "src": "projects/friend-skin-render/gallery/арт2.png",
      "view": "projects/friend-skin-render/_m/арт2.webp",
-     "thumb": "projects/friend-skin-render/_m/арт2.thumb.webp"
+     "thumb": "projects/friend-skin-render/_m/арт2.thumb.webp",
+     "w": 1515,
+     "h": 1080,
+     "bytes": 1006077,
+     "viewW": 1515,
+     "viewH": 1080,
+     "viewBytes": 138834
     },
     {
      "type": "image",
      "src": "projects/friend-skin-render/gallery/арт.png",
      "view": "projects/friend-skin-render/_m/арт.webp",
-     "thumb": "projects/friend-skin-render/_m/арт.thumb.webp"
+     "thumb": "projects/friend-skin-render/_m/арт.thumb.webp",
+     "w": 1515,
+     "h": 1080,
+     "bytes": 1252099,
+     "viewW": 1515,
+     "viewH": 1080,
+     "viewBytes": 169208
     }
    ]
   },
@@ -370,8 +677,11 @@
    "type": "render",
    "date": "2026-01-26",
    "weight": "1.1 MB",
+   "totalBytes": 3606622,
    "hasVideo": false,
    "preview": "projects/friends-night-out/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -381,19 +691,37 @@
      "type": "image",
      "src": "projects/friends-night-out/gallery/арт3.png",
      "view": "projects/friends-night-out/_m/арт3.webp",
-     "thumb": "projects/friends-night-out/_m/арт3.thumb.webp"
+     "thumb": "projects/friends-night-out/_m/арт3.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1199935,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 119966
     },
     {
      "type": "image",
      "src": "projects/friends-night-out/gallery/арт2.png",
      "view": "projects/friends-night-out/_m/арт2.webp",
-     "thumb": "projects/friends-night-out/_m/арт2.thumb.webp"
+     "thumb": "projects/friends-night-out/_m/арт2.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1193608,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 114466
     },
     {
      "type": "image",
      "src": "projects/friends-night-out/gallery/арт.png",
      "view": "projects/friends-night-out/_m/арт.webp",
-     "thumb": "projects/friends-night-out/_m/арт.thumb.webp"
+     "thumb": "projects/friends-night-out/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1213079,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 120756
     }
    ]
   },
@@ -410,8 +738,11 @@
    "type": "render",
    "date": "2026-09-30",
    "weight": "1.2 MB",
+   "totalBytes": 3067904,
    "hasVideo": false,
    "preview": "projects/frog-adventure/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -421,13 +752,25 @@
      "type": "image",
      "src": "projects/frog-adventure/gallery/арт.png",
      "view": "projects/frog-adventure/_m/арт.webp",
-     "thumb": "projects/frog-adventure/_m/арт.thumb.webp"
+     "thumb": "projects/frog-adventure/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1297911,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 170214
     },
     {
      "type": "image",
      "src": "projects/frog-adventure/gallery/1.png",
      "view": "projects/frog-adventure/_m/1.webp",
-     "thumb": "projects/frog-adventure/_m/1.thumb.webp"
+     "thumb": "projects/frog-adventure/_m/1.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1769993,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 138150
     }
    ]
   },
@@ -444,8 +787,11 @@
    "type": "render",
    "date": "2026-09-30",
    "weight": "1.7 MB",
+   "totalBytes": 1737911,
    "hasVideo": false,
    "preview": "projects/golden-field-friends/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -455,7 +801,13 @@
      "type": "image",
      "src": "projects/golden-field-friends/gallery/арт3.png",
      "view": "projects/golden-field-friends/_m/арт3.webp",
-     "thumb": "projects/golden-field-friends/_m/арт3.thumb.webp"
+     "thumb": "projects/golden-field-friends/_m/арт3.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1737911,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 186956
     }
    ]
   },
@@ -472,8 +824,11 @@
    "type": "render",
    "date": "2026-10-15",
    "weight": "2.3 MB",
+   "totalBytes": 4439098,
    "hasVideo": false,
    "preview": "projects/green-suit-guy/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -483,19 +838,37 @@
      "type": "image",
      "src": "projects/green-suit-guy/gallery/3.png",
      "view": "projects/green-suit-guy/_m/3.webp",
-     "thumb": "projects/green-suit-guy/_m/3.thumb.webp"
+     "thumb": "projects/green-suit-guy/_m/3.thumb.webp",
+     "w": 2560,
+     "h": 1440,
+     "bytes": 2432038,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 152226
     },
     {
      "type": "image",
      "src": "projects/green-suit-guy/gallery/1.png",
      "view": "projects/green-suit-guy/_m/1.webp",
-     "thumb": "projects/green-suit-guy/_m/1.thumb.webp"
+     "thumb": "projects/green-suit-guy/_m/1.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 1152832,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 79716
     },
     {
      "type": "image",
      "src": "projects/green-suit-guy/gallery/2.png",
      "view": "projects/green-suit-guy/_m/2.webp",
-     "thumb": "projects/green-suit-guy/_m/2.thumb.webp"
+     "thumb": "projects/green-suit-guy/_m/2.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 854228,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 58840
     }
    ]
   },
@@ -512,8 +885,11 @@
    "type": "render",
    "date": "2024-09-24",
    "weight": "1.5 MB",
+   "totalBytes": 1600249,
    "hasVideo": false,
    "preview": "projects/high-stakes-gambler/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -523,7 +899,13 @@
      "type": "image",
      "src": "projects/high-stakes-gambler/gallery/арт (47).png",
      "view": "projects/high-stakes-gambler/_m/арт (47).webp",
-     "thumb": "projects/high-stakes-gambler/_m/арт (47).thumb.webp"
+     "thumb": "projects/high-stakes-gambler/_m/арт (47).thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1600249,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 109180
     }
    ]
   },
@@ -540,8 +922,11 @@
    "type": "render",
    "date": "2025-12-13",
    "weight": "544.7 KB",
+   "totalBytes": 557760,
    "hasVideo": false,
    "preview": "projects/kotyara-don-quixote/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 988,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -551,7 +936,13 @@
      "type": "image",
      "src": "projects/kotyara-don-quixote/gallery/арт.png",
      "view": "projects/kotyara-don-quixote/_m/арт.webp",
-     "thumb": "projects/kotyara-don-quixote/_m/арт.thumb.webp"
+     "thumb": "projects/kotyara-don-quixote/_m/арт.thumb.webp",
+     "w": 808,
+     "h": 998,
+     "bytes": 557760,
+     "viewW": 808,
+     "viewH": 998,
+     "viewBytes": 44852
     }
    ]
   },
@@ -568,8 +959,11 @@
    "type": "render",
    "date": "2025-12-06",
    "weight": "1.4 MB",
+   "totalBytes": 4536532,
    "hasVideo": false,
    "preview": "projects/kotyara-youtube-banner/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -579,19 +973,37 @@
      "type": "image",
      "src": "projects/kotyara-youtube-banner/gallery/арт2.png",
      "view": "projects/kotyara-youtube-banner/_m/арт2.webp",
-     "thumb": "projects/kotyara-youtube-banner/_m/арт2.thumb.webp"
+     "thumb": "projects/kotyara-youtube-banner/_m/арт2.thumb.webp",
+     "w": 2048,
+     "h": 1152,
+     "bytes": 1472644,
+     "viewW": 2048,
+     "viewH": 1152,
+     "viewBytes": 120354
     },
     {
      "type": "image",
      "src": "projects/kotyara-youtube-banner/gallery/арт3.png",
      "view": "projects/kotyara-youtube-banner/_m/арт3.webp",
-     "thumb": "projects/kotyara-youtube-banner/_m/арт3.thumb.webp"
+     "thumb": "projects/kotyara-youtube-banner/_m/арт3.thumb.webp",
+     "w": 2048,
+     "h": 1152,
+     "bytes": 1534765,
+     "viewW": 2048,
+     "viewH": 1152,
+     "viewBytes": 124844
     },
     {
      "type": "image",
      "src": "projects/kotyara-youtube-banner/gallery/арт5.png",
      "view": "projects/kotyara-youtube-banner/_m/арт5.webp",
-     "thumb": "projects/kotyara-youtube-banner/_m/арт5.thumb.webp"
+     "thumb": "projects/kotyara-youtube-banner/_m/арт5.thumb.webp",
+     "w": 2048,
+     "h": 1152,
+     "bytes": 1529123,
+     "viewW": 2048,
+     "viewH": 1152,
+     "viewBytes": 123176
     }
    ]
   },
@@ -608,8 +1020,11 @@
    "type": "render",
    "date": "2026-05-02",
    "weight": "779.4 KB",
+   "totalBytes": 798149,
    "hasVideo": false,
    "preview": "projects/magic-book-avatar/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -619,7 +1034,13 @@
      "type": "image",
      "src": "projects/magic-book-avatar/gallery/арт.png",
      "view": "projects/magic-book-avatar/_m/арт.webp",
-     "thumb": "projects/magic-book-avatar/_m/арт.thumb.webp"
+     "thumb": "projects/magic-book-avatar/_m/арт.thumb.webp",
+     "w": 1024,
+     "h": 1024,
+     "bytes": 798149,
+     "viewW": 1024,
+     "viewH": 1024,
+     "viewBytes": 64662
     }
    ]
   },
@@ -636,8 +1057,11 @@
    "type": "render",
    "date": "2026-10-18",
    "weight": "1 MB",
+   "totalBytes": 1619311,
    "hasVideo": false,
    "preview": "projects/maretu-reference/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -647,13 +1071,25 @@
      "type": "image",
      "src": "projects/maretu-reference/gallery/арт.png",
      "view": "projects/maretu-reference/_m/арт.webp",
-     "thumb": "projects/maretu-reference/_m/арт.thumb.webp"
+     "thumb": "projects/maretu-reference/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1050811,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 125676
     },
     {
      "type": "image",
      "src": "projects/maretu-reference/gallery/фон.png",
      "view": "projects/maretu-reference/_m/фон.webp",
-     "thumb": "projects/maretu-reference/_m/фон.thumb.webp"
+     "thumb": "projects/maretu-reference/_m/фон.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 568500,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 67608
     }
    ]
   },
@@ -670,8 +1106,11 @@
    "type": "render",
    "date": "2026-10-12",
    "weight": "1.2 MB",
+   "totalBytes": 1230388,
    "hasVideo": false,
    "preview": "projects/mouse-girl-leaves/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -681,7 +1120,50 @@
      "type": "image",
      "src": "projects/mouse-girl-leaves/gallery/арт.png",
      "view": "projects/mouse-girl-leaves/_m/арт.webp",
-     "thumb": "projects/mouse-girl-leaves/_m/арт.thumb.webp"
+     "thumb": "projects/mouse-girl-leaves/_m/арт.thumb.webp",
+     "w": 2560,
+     "h": 1440,
+     "bytes": 1230388,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 103736
+    }
+   ]
+  },
+  {
+   "id": "neon-crosshair",
+   "name": {
+    "ru": "Неоновый прицел",
+    "en": "Neon Crosshair"
+   },
+   "description": {
+    "ru": "Заказная аватарка с персонажем, вооружённым АВП, на фоне киберпанк-города. Холодное неоновое освещение и тёмное окружение создают напряжённую атмосферу ночного мегаполиса.",
+    "en": "A commissioned avatar featuring an AWP-wielding character against a cyberpunk cityscape. Cool neon lighting and dark surroundings create the tense atmosphere of a nighttime metropolis."
+   },
+   "type": "render",
+   "date": "2026-11-29",
+   "weight": "2 MB",
+   "totalBytes": 2121529,
+   "hasVideo": false,
+   "preview": "projects/neon-crosshair/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
+   "download": {
+    "kind": "none",
+    "reason": "lost"
+   },
+   "gallery": [
+    {
+     "type": "image",
+     "src": "projects/neon-crosshair/gallery/арт.png",
+     "view": "projects/neon-crosshair/_m/арт.webp",
+     "thumb": "projects/neon-crosshair/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1920,
+     "bytes": 2121529,
+     "viewW": 1920,
+     "viewH": 1920,
+     "viewBytes": 119016
     }
    ]
   },
@@ -698,8 +1180,11 @@
    "type": "render",
    "date": "2026-10-17",
    "weight": "1.9 MB",
+   "totalBytes": 1971378,
    "hasVideo": false,
    "preview": "projects/night-city-swordsman/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -709,7 +1194,13 @@
      "type": "image",
      "src": "projects/night-city-swordsman/gallery/tt11.png",
      "view": "projects/night-city-swordsman/_m/tt11.webp",
-     "thumb": "projects/night-city-swordsman/_m/tt11.thumb.webp"
+     "thumb": "projects/night-city-swordsman/_m/tt11.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1971378,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 206690
     }
    ]
   },
@@ -726,8 +1217,11 @@
    "type": "render",
    "date": "2025-10-12",
    "weight": "1.1 MB",
+   "totalBytes": 2195670,
    "hasVideo": false,
    "preview": "projects/oneshot-niko-render/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -737,13 +1231,25 @@
      "type": "image",
      "src": "projects/oneshot-niko-render/gallery/арт2.png",
      "view": "projects/oneshot-niko-render/_m/арт2.webp",
-     "thumb": "projects/oneshot-niko-render/_m/арт2.thumb.webp"
+     "thumb": "projects/oneshot-niko-render/_m/арт2.thumb.webp",
+     "w": 2560,
+     "h": 1440,
+     "bytes": 1103708,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 90264
     },
     {
      "type": "image",
      "src": "projects/oneshot-niko-render/gallery/1.png",
      "view": "projects/oneshot-niko-render/_m/1.webp",
-     "thumb": "projects/oneshot-niko-render/_m/1.thumb.webp"
+     "thumb": "projects/oneshot-niko-render/_m/1.thumb.webp",
+     "w": 2560,
+     "h": 1440,
+     "bytes": 1091962,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 92226
     }
    ]
   },
@@ -760,8 +1266,11 @@
    "type": "render",
    "date": "2025-10-18",
    "weight": "689.6 KB",
+   "totalBytes": 3751721,
    "hasVideo": false,
    "preview": "projects/paradise-character-cards/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 958,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -771,55 +1280,61 @@
      "type": "image",
      "src": "projects/paradise-character-cards/gallery/арт_4.png",
      "view": "projects/paradise-character-cards/_m/арт_4.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт_4.thumb.webp"
-    },
-    {
-     "type": "image",
-     "src": "projects/paradise-character-cards/gallery/арт_4.png",
-     "view": "projects/paradise-character-cards/_m/арт_4.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт_4.thumb.webp"
-    },
-    {
-     "type": "image",
-     "src": "projects/paradise-character-cards/gallery/арт_4.png",
-     "view": "projects/paradise-character-cards/_m/арт_4.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт_4.thumb.webp"
-    },
-    {
-     "type": "image",
-     "src": "projects/paradise-character-cards/gallery/арт_4.png",
-     "view": "projects/paradise-character-cards/_m/арт_4.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт_4.thumb.webp"
-    },
-    {
-     "type": "image",
-     "src": "projects/paradise-character-cards/gallery/арт_4.png",
-     "view": "projects/paradise-character-cards/_m/арт_4.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт_4.thumb.webp"
+     "thumb": "projects/paradise-character-cards/_m/арт_4.thumb.webp",
+     "w": 1069,
+     "h": 1280,
+     "bytes": 985925,
+     "viewW": 1069,
+     "viewH": 1280,
+     "viewBytes": 82858
     },
     {
      "type": "image",
      "src": "projects/paradise-character-cards/gallery/арт.png",
      "view": "projects/paradise-character-cards/_m/арт.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт.thumb.webp"
+     "thumb": "projects/paradise-character-cards/_m/арт.thumb.webp",
+     "w": 1069,
+     "h": 1280,
+     "bytes": 706145,
+     "viewW": 1069,
+     "viewH": 1280,
+     "viewBytes": 51178
     },
     {
      "type": "image",
      "src": "projects/paradise-character-cards/gallery/арт_1.png",
      "view": "projects/paradise-character-cards/_m/арт_1.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт_1.thumb.webp"
+     "thumb": "projects/paradise-character-cards/_m/арт_1.thumb.webp",
+     "w": 1069,
+     "h": 1280,
+     "bytes": 763965,
+     "viewW": 1069,
+     "viewH": 1280,
+     "viewBytes": 79718
     },
     {
      "type": "image",
      "src": "projects/paradise-character-cards/gallery/арт_2.png",
      "view": "projects/paradise-character-cards/_m/арт_2.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт_2.thumb.webp"
+     "thumb": "projects/paradise-character-cards/_m/арт_2.thumb.webp",
+     "w": 1069,
+     "h": 1280,
+     "bytes": 794537,
+     "viewW": 1069,
+     "viewH": 1280,
+     "viewBytes": 68372
     },
     {
      "type": "image",
      "src": "projects/paradise-character-cards/gallery/арт_3.png",
      "view": "projects/paradise-character-cards/_m/арт_3.webp",
-     "thumb": "projects/paradise-character-cards/_m/арт_3.thumb.webp"
+     "thumb": "projects/paradise-character-cards/_m/арт_3.thumb.webp",
+     "w": 1069,
+     "h": 1280,
+     "bytes": 501149,
+     "viewW": 1069,
+     "viewH": 1280,
+     "viewBytes": 60062
     }
    ]
   },
@@ -836,8 +1351,11 @@
    "type": "render",
    "date": "2026-10-18",
    "weight": "528 KB",
+   "totalBytes": 540722,
    "hasVideo": false,
    "preview": "projects/pipng-avatar/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -847,7 +1365,13 @@
      "type": "image",
      "src": "projects/pipng-avatar/gallery/арт2.png",
      "view": "projects/pipng-avatar/_m/арт2.webp",
-     "thumb": "projects/pipng-avatar/_m/арт2.thumb.webp"
+     "thumb": "projects/pipng-avatar/_m/арт2.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 540722,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 33706
     }
    ]
   },
@@ -864,8 +1388,11 @@
    "type": "render",
    "date": "2026-10-12",
    "weight": "2.3 MB",
+   "totalBytes": 4863255,
    "hasVideo": false,
    "preview": "projects/pipng-campfire/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 333,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -875,13 +1402,25 @@
      "type": "image",
      "src": "projects/pipng-campfire/gallery/арт2.png",
      "view": "projects/pipng-campfire/_m/арт2.webp",
-     "thumb": "projects/pipng-campfire/_m/арт2.thumb.webp"
+     "thumb": "projects/pipng-campfire/_m/арт2.thumb.webp",
+     "w": 2592,
+     "h": 1080,
+     "bytes": 2430321,
+     "viewW": 2560,
+     "viewH": 1067,
+     "viewBytes": 172272
     },
     {
      "type": "image",
      "src": "projects/pipng-campfire/gallery/арт.png",
      "view": "projects/pipng-campfire/_m/арт.webp",
-     "thumb": "projects/pipng-campfire/_m/арт.thumb.webp"
+     "thumb": "projects/pipng-campfire/_m/арт.thumb.webp",
+     "w": 2592,
+     "h": 1080,
+     "bytes": 2432934,
+     "viewW": 2560,
+     "viewH": 1067,
+     "viewBytes": 173320
     }
    ]
   },
@@ -898,8 +1437,11 @@
    "type": "render",
    "date": "2026-10-23",
    "weight": "1.3 MB",
+   "totalBytes": 1343828,
    "hasVideo": false,
    "preview": "projects/pipng-intro-render/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -909,7 +1451,13 @@
      "type": "image",
      "src": "projects/pipng-intro-render/gallery/арт1.png",
      "view": "projects/pipng-intro-render/_m/арт1.webp",
-     "thumb": "projects/pipng-intro-render/_m/арт1.thumb.webp"
+     "thumb": "projects/pipng-intro-render/_m/арт1.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1343828,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 132122
     }
    ]
   },
@@ -926,8 +1474,11 @@
    "type": "render",
    "date": "2026-10-13",
    "weight": "1.1 MB",
+   "totalBytes": 1161797,
    "hasVideo": false,
    "preview": "projects/purple-checker-banner/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -937,7 +1488,13 @@
      "type": "image",
      "src": "projects/purple-checker-banner/gallery/арт123.png",
      "view": "projects/purple-checker-banner/_m/арт123.webp",
-     "thumb": "projects/purple-checker-banner/_m/арт123.thumb.webp"
+     "thumb": "projects/purple-checker-banner/_m/арт123.thumb.webp",
+     "w": 1600,
+     "h": 900,
+     "bytes": 1161797,
+     "viewW": 1600,
+     "viewH": 900,
+     "viewBytes": 167946
     }
    ]
   },
@@ -954,8 +1511,11 @@
    "type": "render",
    "date": "2026-10-18",
    "weight": "931.2 KB",
+   "totalBytes": 953553,
    "hasVideo": false,
    "preview": "projects/purple-guy-avatar/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -965,7 +1525,13 @@
      "type": "image",
      "src": "projects/purple-guy-avatar/gallery/арт.png",
      "view": "projects/purple-guy-avatar/_m/арт.webp",
-     "thumb": "projects/purple-guy-avatar/_m/арт.thumb.webp"
+     "thumb": "projects/purple-guy-avatar/_m/арт.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 953553,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 74996
     }
    ]
   },
@@ -982,8 +1548,11 @@
    "type": "render",
    "date": "2026-09-29",
    "weight": "900.6 KB",
+   "totalBytes": 922166,
    "hasVideo": false,
    "preview": "projects/rainyday/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -993,7 +1562,13 @@
      "type": "image",
      "src": "projects/rainyday/gallery/арт.png",
      "view": "projects/rainyday/_m/арт.webp",
-     "thumb": "projects/rainyday/_m/арт.thumb.webp"
+     "thumb": "projects/rainyday/_m/арт.thumb.webp",
+     "w": 1000,
+     "h": 1000,
+     "bytes": 922166,
+     "viewW": 1000,
+     "viewH": 1000,
+     "viewBytes": 83350
     }
    ]
   },
@@ -1010,8 +1585,11 @@
    "type": "render",
    "date": "2026-10-22",
    "weight": "1.2 MB",
+   "totalBytes": 1344612,
    "hasVideo": false,
    "preview": "projects/red-guy-meme/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 420,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1021,13 +1599,25 @@
      "type": "image",
      "src": "projects/red-guy-meme/gallery/арт2.png",
      "view": "projects/red-guy-meme/_m/арт2.webp",
-     "thumb": "projects/red-guy-meme/_m/арт2.thumb.webp"
+     "thumb": "projects/red-guy-meme/_m/арт2.thumb.webp",
+     "w": 1920,
+     "h": 1009,
+     "bytes": 1221702,
+     "viewW": 1920,
+     "viewH": 1009,
+     "viewBytes": 151520
     },
     {
      "type": "image",
      "src": "projects/red-guy-meme/gallery/images (11).jpg",
      "view": "projects/red-guy-meme/_m/images (11).webp",
-     "thumb": "projects/red-guy-meme/_m/images (11).thumb.webp"
+     "thumb": "projects/red-guy-meme/_m/images (11).thumb.webp",
+     "w": 782,
+     "h": 362,
+     "bytes": 122910,
+     "viewW": 782,
+     "viewH": 362,
+     "viewBytes": 87352
     }
    ]
   },
@@ -1044,8 +1634,11 @@
    "type": "render",
    "date": "2026-04-20",
    "weight": "460.9 KB",
+   "totalBytes": 472003,
    "hasVideo": false,
    "preview": "projects/red-shadow-remake/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 389,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1055,7 +1648,13 @@
      "type": "image",
      "src": "projects/red-shadow-remake/gallery/арт.png",
      "view": "projects/red-shadow-remake/_m/арт.webp",
-     "thumb": "projects/red-shadow-remake/_m/арт.thumb.webp"
+     "thumb": "projects/red-shadow-remake/_m/арт.thumb.webp",
+     "w": 2220,
+     "h": 1080,
+     "bytes": 472003,
+     "viewW": 2220,
+     "viewH": 1080,
+     "viewBytes": 56490
     }
    ]
   },
@@ -1072,8 +1671,11 @@
    "type": "render",
    "date": "2026-05-23",
    "weight": "1.2 MB",
+   "totalBytes": 2460650,
    "hasVideo": false,
    "preview": "projects/singleplayer/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1083,13 +1685,25 @@
      "type": "image",
      "src": "projects/singleplayer/gallery/арт.png",
      "view": "projects/singleplayer/_m/арт.webp",
-     "thumb": "projects/singleplayer/_m/арт.thumb.webp"
+     "thumb": "projects/singleplayer/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1233164,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 160340
     },
     {
      "type": "image",
      "src": "projects/singleplayer/gallery/арт2.png",
      "view": "projects/singleplayer/_m/арт2.webp",
-     "thumb": "projects/singleplayer/_m/арт2.thumb.webp"
+     "thumb": "projects/singleplayer/_m/арт2.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1227486,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 156472
     }
    ]
   },
@@ -1106,8 +1720,11 @@
    "type": "render",
    "date": "2026-04-16",
    "weight": "959.3 KB",
+   "totalBytes": 1954215,
    "hasVideo": false,
    "preview": "projects/something-liminal/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 800,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1117,13 +1734,25 @@
      "type": "image",
      "src": "projects/something-liminal/gallery/арт.png",
      "view": "projects/something-liminal/_m/арт.webp",
-     "thumb": "projects/something-liminal/_m/арт.thumb.webp"
+     "thumb": "projects/something-liminal/_m/арт.thumb.webp",
+     "w": 997,
+     "h": 997,
+     "bytes": 982333,
+     "viewW": 997,
+     "viewH": 997,
+     "viewBytes": 80774
     },
     {
      "type": "image",
      "src": "projects/something-liminal/gallery/арт2.png",
      "view": "projects/something-liminal/_m/арт2.webp",
-     "thumb": "projects/something-liminal/_m/арт2.thumb.webp"
+     "thumb": "projects/something-liminal/_m/арт2.thumb.webp",
+     "w": 997,
+     "h": 997,
+     "bytes": 971882,
+     "viewW": 997,
+     "viewH": 997,
+     "viewBytes": 74630
     }
    ]
   },
@@ -1140,8 +1769,11 @@
    "type": "render",
    "date": "2026-03-21",
    "weight": "4.5 MB",
+   "totalBytes": 16492031,
    "hasVideo": false,
    "preview": "projects/starfall/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1151,19 +1783,37 @@
      "type": "image",
      "src": "projects/starfall/gallery/арт2.png",
      "view": "projects/starfall/_m/арт2.webp",
-     "thumb": "projects/starfall/_m/арт2.thumb.webp"
+     "thumb": "projects/starfall/_m/арт2.thumb.webp",
+     "w": 3840,
+     "h": 2160,
+     "bytes": 4736608,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 127074
     },
     {
      "type": "image",
      "src": "projects/starfall/gallery/арт.png",
      "view": "projects/starfall/_m/арт.webp",
-     "thumb": "projects/starfall/_m/арт.thumb.webp"
+     "thumb": "projects/starfall/_m/арт.thumb.webp",
+     "w": 3840,
+     "h": 2160,
+     "bytes": 5776532,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 147110
     },
     {
      "type": "image",
      "src": "projects/starfall/gallery/арт3.png",
      "view": "projects/starfall/_m/арт3.webp",
-     "thumb": "projects/starfall/_m/арт3.thumb.webp"
+     "thumb": "projects/starfall/_m/арт3.thumb.webp",
+     "w": 3840,
+     "h": 2160,
+     "bytes": 5978891,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 154458
     }
    ]
   },
@@ -1180,8 +1830,11 @@
    "type": "render",
    "date": "2026-06-17",
    "weight": "355.6 KB",
+   "totalBytes": 364135,
    "hasVideo": false,
    "preview": "projects/steve-test-render/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 349,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1191,7 +1844,13 @@
      "type": "image",
      "src": "projects/steve-test-render/gallery/learn1.png",
      "view": "projects/steve-test-render/_m/learn1.webp",
-     "thumb": "projects/steve-test-render/_m/learn1.thumb.webp"
+     "thumb": "projects/steve-test-render/_m/learn1.thumb.webp",
+     "w": 1920,
+     "h": 838,
+     "bytes": 364135,
+     "viewW": 1920,
+     "viewH": 838,
+     "viewBytes": 36240
     }
    ]
   },
@@ -1208,8 +1867,11 @@
    "type": "render",
    "date": "2026-10-10",
    "weight": "1.6 MB",
+   "totalBytes": 5053374,
    "hasVideo": false,
    "preview": "projects/sugar-rush/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 430,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1219,19 +1881,37 @@
      "type": "image",
      "src": "projects/sugar-rush/gallery/арт1.png",
      "view": "projects/sugar-rush/_m/арт1.webp",
-     "thumb": "projects/sugar-rush/_m/арт1.thumb.webp"
+     "thumb": "projects/sugar-rush/_m/арт1.thumb.webp",
+     "w": 1920,
+     "h": 1033,
+     "bytes": 1677529,
+     "viewW": 1920,
+     "viewH": 1033,
+     "viewBytes": 97984
     },
     {
      "type": "image",
      "src": "projects/sugar-rush/gallery/3.png",
      "view": "projects/sugar-rush/_m/3.webp",
-     "thumb": "projects/sugar-rush/_m/3.thumb.webp"
+     "thumb": "projects/sugar-rush/_m/3.thumb.webp",
+     "w": 1080,
+     "h": 1080,
+     "bytes": 953572,
+     "viewW": 1080,
+     "viewH": 1080,
+     "viewBytes": 56926
     },
     {
      "type": "image",
      "src": "projects/sugar-rush/gallery/арт2.png",
      "view": "projects/sugar-rush/_m/арт2.webp",
-     "thumb": "projects/sugar-rush/_m/арт2.thumb.webp"
+     "thumb": "projects/sugar-rush/_m/арт2.thumb.webp",
+     "w": 2582,
+     "h": 1080,
+     "bytes": 2422273,
+     "viewW": 2560,
+     "viewH": 1071,
+     "viewBytes": 140966
     }
    ]
   },
@@ -1248,8 +1928,11 @@
    "type": "render",
    "date": "2025-01-25",
    "weight": "5.6 MB",
+   "totalBytes": 5880813,
    "hasVideo": false,
    "preview": "projects/suncore-end-opening/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1259,7 +1942,13 @@
      "type": "image",
      "src": "projects/suncore-end-opening/gallery/арт (32).png",
      "view": "projects/suncore-end-opening/_m/арт (32).webp",
-     "thumb": "projects/suncore-end-opening/_m/арт (32).thumb.webp"
+     "thumb": "projects/suncore-end-opening/_m/арт (32).thumb.webp",
+     "w": 3840,
+     "h": 2160,
+     "bytes": 5880813,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 156604
     }
    ]
   },
@@ -1276,8 +1965,11 @@
    "type": "render",
    "date": "2025-01-08",
    "weight": "5.4 MB",
+   "totalBytes": 5694417,
    "hasVideo": false,
    "preview": "projects/suncore-preview/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1287,7 +1979,13 @@
      "type": "image",
      "src": "projects/suncore-preview/gallery/арт (36).png",
      "view": "projects/suncore-preview/_m/арт (36).webp",
-     "thumb": "projects/suncore-preview/_m/арт (36).thumb.webp"
+     "thumb": "projects/suncore-preview/_m/арт (36).thumb.webp",
+     "w": 3840,
+     "h": 2160,
+     "bytes": 5694417,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 368888
     }
    ]
   },
@@ -1304,8 +2002,11 @@
    "type": "render",
    "date": "2026-10-22",
    "weight": "1.3 MB",
+   "totalBytes": 1338429,
    "hasVideo": false,
    "preview": "projects/teal-hair-sunset/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1315,7 +2016,74 @@
      "type": "image",
      "src": "projects/teal-hair-sunset/gallery/арт.png",
      "view": "projects/teal-hair-sunset/_m/арт.webp",
-     "thumb": "projects/teal-hair-sunset/_m/арт.thumb.webp"
+     "thumb": "projects/teal-hair-sunset/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1338429,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 136610
+    }
+   ]
+  },
+  {
+   "id": "the-last-shelter",
+   "name": {
+    "ru": "Последнее убежище",
+    "en": "The Last Shelter"
+   },
+   "description": {
+    "ru": "Заказной рендер для игры «Бункер», в котором группа персонажей собирается за одним столом. Среди альтернативных версий работы скрывается небольшая пасхалка — Verity. Кажется, ему тоже нашлось место в убежище.",
+    "en": "A commissioned render for the game Bunker, featuring a group of characters gathered around a table. One of the alternate versions hides a little Easter egg — Verity. Apparently, there was room for him in the shelter as well."
+   },
+   "type": "render",
+   "date": "2026-11-26",
+   "weight": "1.8 MB",
+   "totalBytes": 5448067,
+   "hasVideo": false,
+   "preview": "projects/the-last-shelter/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
+   "download": {
+    "kind": "none",
+    "reason": "lost"
+   },
+   "gallery": [
+    {
+     "type": "image",
+     "src": "projects/the-last-shelter/gallery/арт.png",
+     "view": "projects/the-last-shelter/_m/арт.webp",
+     "thumb": "projects/the-last-shelter/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1929655,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 124446
+    },
+    {
+     "type": "image",
+     "src": "projects/the-last-shelter/gallery/арт2.png",
+     "view": "projects/the-last-shelter/_m/арт2.webp",
+     "thumb": "projects/the-last-shelter/_m/арт2.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1788659,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 112588
+    },
+    {
+     "type": "image",
+     "src": "projects/the-last-shelter/gallery/арт3.png",
+     "view": "projects/the-last-shelter/_m/арт3.webp",
+     "thumb": "projects/the-last-shelter/_m/арт3.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 1729753,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 114626
     }
    ]
   },
@@ -1332,8 +2100,11 @@
    "type": "render",
    "date": "2025-10-12",
    "weight": "3 MB",
+   "totalBytes": 3103169,
    "hasVideo": false,
    "preview": "projects/through-patches-of-violet/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1343,7 +2114,50 @@
      "type": "image",
      "src": "projects/through-patches-of-violet/gallery/арт2.png",
      "view": "projects/through-patches-of-violet/_m/арт2.webp",
-     "thumb": "projects/through-patches-of-violet/_m/арт2.thumb.webp"
+     "thumb": "projects/through-patches-of-violet/_m/арт2.thumb.webp",
+     "w": 3840,
+     "h": 2160,
+     "bytes": 3103169,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 145438
+    }
+   ]
+  },
+  {
+   "id": "violet-dimension",
+   "name": {
+    "ru": "Фиолетовое измерение",
+    "en": "Violet Dimension"
+   },
+   "description": {
+    "ru": "Баннер, созданный для YouTube-контентмейкера. Насыщенные цвета, необычная геометрия пространства и яркий персонаж формируют немного сюрреалистичную композицию.",
+    "en": "A banner created for a YouTube content creator. Vibrant colors, unusual spatial geometry, and a colorful character form a slightly surreal composition."
+   },
+   "type": "render",
+   "date": "2026-11-13",
+   "weight": "897.4 KB",
+   "totalBytes": 918957,
+   "hasVideo": false,
+   "preview": "projects/violet-dimension/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
+   "download": {
+    "kind": "none",
+    "reason": "lost"
+   },
+   "gallery": [
+    {
+     "type": "image",
+     "src": "projects/violet-dimension/gallery/арт.png",
+     "view": "projects/violet-dimension/_m/арт.webp",
+     "thumb": "projects/violet-dimension/_m/арт.thumb.webp",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 918957,
+     "viewW": 1920,
+     "viewH": 1080,
+     "viewBytes": 71656
     }
    ]
   },
@@ -1360,8 +2174,11 @@
    "type": "render",
    "date": "2025-11-27",
    "weight": "1.4 MB",
+   "totalBytes": 1481103,
    "hasVideo": false,
    "preview": "projects/warden-city-mael1a/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1371,7 +2188,13 @@
      "type": "image",
      "src": "projects/warden-city-mael1a/gallery/арт.png",
      "view": "projects/warden-city-mael1a/_m/арт.webp",
-     "thumb": "projects/warden-city-mael1a/_m/арт.thumb.webp"
+     "thumb": "projects/warden-city-mael1a/_m/арт.thumb.webp",
+     "w": 2560,
+     "h": 1440,
+     "bytes": 1481103,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 118346
     }
    ]
   },
@@ -1388,8 +2211,11 @@
    "type": "render",
    "date": "2026-10-14",
    "weight": "3.8 MB",
+   "totalBytes": 4024736,
    "hasVideo": false,
    "preview": "projects/winter-snow-banner/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 450,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1399,7 +2225,13 @@
      "type": "image",
      "src": "projects/winter-snow-banner/gallery/1.png",
      "view": "projects/winter-snow-banner/_m/1.webp",
-     "thumb": "projects/winter-snow-banner/_m/1.thumb.webp"
+     "thumb": "projects/winter-snow-banner/_m/1.thumb.webp",
+     "w": 2560,
+     "h": 1440,
+     "bytes": 4024736,
+     "viewW": 2560,
+     "viewH": 1440,
+     "viewBytes": 367798
     }
    ]
   },
@@ -1416,8 +2248,11 @@
    "type": "render",
    "date": "2026-01-02",
    "weight": "995 KB",
+   "totalBytes": 1907888,
    "hasVideo": false,
    "preview": "projects/you-can-do-anything/_m/preview.webp",
+   "previewW": 800,
+   "previewH": 432,
    "download": {
     "kind": "none",
     "reason": "lost"
@@ -1427,13 +2262,25 @@
      "type": "image",
      "src": "projects/you-can-do-anything/gallery/арт.png",
      "view": "projects/you-can-do-anything/_m/арт.webp",
-     "thumb": "projects/you-can-do-anything/_m/арт.thumb.webp"
+     "thumb": "projects/you-can-do-anything/_m/арт.thumb.webp",
+     "w": 2560,
+     "h": 1383,
+     "bytes": 1018927,
+     "viewW": 2560,
+     "viewH": 1383,
+     "viewBytes": 102184
     },
     {
      "type": "image",
      "src": "projects/you-can-do-anything/gallery/арт2.png",
      "view": "projects/you-can-do-anything/_m/арт2.webp",
-     "thumb": "projects/you-can-do-anything/_m/арт2.thumb.webp"
+     "thumb": "projects/you-can-do-anything/_m/арт2.thumb.webp",
+     "w": 2560,
+     "h": 1383,
+     "bytes": 888961,
+     "viewW": 2560,
+     "viewH": 1383,
+     "viewBytes": 93854
     }
    ]
   }

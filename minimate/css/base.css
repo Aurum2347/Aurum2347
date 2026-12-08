@@ -1,0 +1,177 @@
+/* ===== Сброс и основа ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+    font-family: var(--font-body);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top, rgba(91, 135, 49, 0.07), transparent 60%),
+        var(--bg-primary);
+}
+/* лёгкая «блочная» сетка на фоне */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.35;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 32px 32px;
+}
+img { max-width: 100%; }
+button { font: inherit; color: inherit; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border-light); border: 2px solid var(--bg-primary); }
+@media (hover: hover) {
+    ::-webkit-scrollbar-thumb:hover { background: var(--mc-green); }
+}
+/* атрибут hidden сильнее любого display у компонентов (flex/grid) */
+[hidden] { display: none !important; }
+
+/* ===== Фокус: пиксельная жёлтая рамка ===== */
+/* один стиль для всех: жёлтая рамка 3px снаружи + чёрное кольцо;
+   внутри обрезающих контейнеров — та же рамка внутрь (outline-offset: -3px) */
+:focus { outline: none; }
+:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--black);
+}
+/* контейнеры с tabindex="-1" (секция, диалоги) получают фокус программно — без рамки;
+   :where() держит специфичность низкой, чтобы тени диалогов не сбрасывались */
+:where([tabindex="-1"]):focus-visible { outline: none; box-shadow: none; }
+.skip-link {
+    position: absolute;
+    left: 8px;
+    top: -100px;
+    z-index: 2000;
+    padding: 10px 16px;
+    background: var(--black);
+    color: var(--text-gold);
+    font-family: var(--font-pixel);
+    text-decoration: none;
+    border: 2px solid var(--text-gold);
+}
+.skip-link:focus { top: 8px; }
+.noscript {
+    margin: calc(var(--header-h) + 16px) auto 0;
+    max-width: 640px;
+    padding: 16px;
+    text-align: center;
+    font-family: var(--font-pixel);
+    background: var(--bg-panel);
+    box-shadow: var(--bevel);
+    border: 3px solid var(--black);
+}
+
+/* ===== Кнопки в стиле Minecraft ===== */
+.mc-btn {
+    --btn-color: var(--mc-green);
+    --btn-light: var(--mc-green-light);
+    --btn-dark: var(--mc-green-dark);
+    --btn-hover: var(--mc-green-hover);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 20px;
+    position: relative;
+    overflow: hidden;
+    font-family: var(--font-pixel);
+    font-size: 14px;
+    line-height: 1.3;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+    color: var(--text-primary);
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.5);
+    cursor: pointer;
+    background: var(--btn-color);
+    border: 3px solid var(--black);
+    box-shadow:
+        inset 3px 3px 0 var(--btn-light),
+        inset -3px -3px 0 var(--btn-dark),
+        var(--drop);
+    transition: background-color .2s var(--ease), transform .2s var(--ease), box-shadow .2s var(--ease);
+}
+.mc-btn svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+    filter: drop-shadow(1px 1px 0 rgba(0,0,0,0.5));
+    flex-shrink: 0;
+}
+.mc-btn:focus-visible { box-shadow: inset 3px 3px 0 var(--btn-light), inset -3px -3px 0 var(--btn-dark), 0 0 0 5px var(--black); }
+.mc-btn:active {
+    transform: translateY(2px);
+    box-shadow: inset 3px 3px 0 var(--btn-dark), inset -3px -3px 0 var(--btn-light);
+}
+@media (hover: hover) {
+    .mc-btn:hover {
+        background: var(--btn-hover);
+        box-shadow: inset 3px 3px 0 var(--btn-light), inset -3px -3px 0 var(--btn-dark), 0 6px 0 rgba(0,0,0,0.3);
+    }
+    /* подъём только без нажатия: :active выше остаётся главным */
+    .mc-btn:hover:not(:active) { transform: translateY(-1px); }
+}
+/* цветовые варианты */
+.mc-btn-gray { --btn-color: var(--mc-gray); --btn-light: var(--mc-gray-light); --btn-dark: var(--mc-gray-dark); --btn-hover: var(--mc-gray-hover); }
+.mc-btn-purple { --btn-color: var(--mc-purple); --btn-light: var(--mc-purple-light); --btn-dark: var(--mc-purple-dark); --btn-hover: var(--mc-purple-hover); }
+.mc-btn-forest { --btn-color: var(--mc-forest); --btn-light: var(--mc-forest-light); --btn-dark: var(--mc-forest-dark); --btn-hover: var(--mc-forest-hover); }
+.mc-btn-stone { --btn-color: var(--stone); --btn-light: var(--stone-light); --btn-dark: var(--stone-dark); --btn-hover: #474747; }
+.mc-btn-tg {
+    --btn-color: #13212f; --btn-light: var(--mc-tg-dark); --btn-dark: #0a141d; --btn-hover: #1b2e42;
+    color: var(--mc-tg);
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.6);
+}
+.mc-btn-small { width: auto; min-height: 36px; padding: 6px 12px; font-size: 12px; }
+
+/* ===== Подвал ===== */
+.footer {
+    margin-top: auto;
+    padding: 28px var(--page-pad);
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-family: var(--font-pixel);
+    letter-spacing: 0.5px;
+    background: linear-gradient(to bottom, var(--bg-header), #050505);
+    border-top: 3px solid var(--black);
+    box-shadow: inset 0 1px 0 var(--border-color);
+}
+.footer a { color: inherit; text-decoration: none; transition: color .2s var(--ease); }
+.footer a:focus-visible { color: var(--mc-green-light); }
+@media (hover: hover) {
+    .footer a:hover { color: var(--mc-green-light); }
+}
+.footer-home { margin-top: 8px; }
+.footer-home a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) {
+    .footer { padding: 20px 16px; font-size: 11px; }
+}
+
+/* ===== Меньше движения ===== */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        /* 0s, а не 0.01ms: иначе у потомков (transition: all) «переезжает» унаследованная
+           visibility и focus() при открытии диалога не срабатывает; тосты ждут таймер */
+        transition-duration: 0s !important;
+        scroll-behavior: auto !important;
+    }
+}

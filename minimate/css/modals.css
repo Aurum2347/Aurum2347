@@ -1,0 +1,240 @@
+/* ===== Диалоги: общее (затемнение, панель, кнопка закрытия) ===== */
+html.mm-locked, html.mm-locked body { overflow: hidden; }
+html.mm-wait, html.mm-wait * { cursor: progress; }
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: rgba(6, 6, 8, 0.86);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .24s var(--ease), visibility 0s var(--ease) .24s;
+}
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+    /* visibility без перехода: при открытии видно сразу, и focus() попадает внутрь (и при reduced-motion) */
+    transition: opacity .24s var(--ease);
+}
+/* верхний диалог поверх нижнего (Mine-imator над просмотрщиком, версии над Mine-imator) */
+#miModalOverlay { z-index: 2010; }
+#versionModalOverlay { z-index: 2020; }
+#memeOverlay { z-index: 2030; }
+
+/* панель-«каменная плита» с фаской */
+.mi-modal,
+.version-modal,
+.meme-modal {
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+    background: var(--bg-modal);
+    border: 3px solid var(--black);
+    box-shadow:
+        inset 3px 3px 0 #3d3d3d,
+        inset -3px -3px 0 #0b0b0b,
+        0 24px 60px rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    transform: translateY(16px) scale(.97);
+    transition: transform .3s var(--ease-out), opacity .24s var(--ease);
+}
+.modal-overlay.active .mi-modal,
+.modal-overlay.active .version-modal,
+.modal-overlay.active .meme-modal {
+    opacity: 1;
+    transform: none;
+}
+
+/* кнопка закрытия: каменный квадрат с крестиком */
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 10;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    color: var(--text-primary);
+    cursor: pointer;
+    background: var(--stone);
+    border: 3px solid var(--black);
+    box-shadow: inset 2px 2px 0 var(--stone-light), inset -2px -2px 0 var(--stone-dark), 0 3px 0 rgba(0, 0, 0, 0.35);
+    transition: background-color .15s var(--ease), transform .15s var(--ease);
+}
+.modal-close svg { width: 18px; height: 18px; fill: currentColor; filter: drop-shadow(1px 1px 0 rgba(0, 0, 0, 0.6)); }
+.modal-close:focus-visible { box-shadow: inset 2px 2px 0 var(--stone-light), inset -2px -2px 0 var(--stone-dark), 0 0 0 5px var(--black); }
+@media (hover: hover) {
+    .modal-close:hover { background: var(--mc-danger); transform: translateY(-1px); }
+}
+.modal-close:active { transform: translateY(1px); box-shadow: inset 2px 2px 0 var(--stone-dark), inset -2px -2px 0 var(--stone-light); }
+
+/* ===== Mine-imator ===== */
+.mi-modal { max-width: 480px; }
+.mi-modal-gif {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 180px;
+    overflow: hidden;
+    background: #111;
+    border-bottom: 3px solid var(--black);
+    box-shadow: inset 0 -2px 0 var(--border-color);
+}
+.mi-modal-gif img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+.mi-modal-content {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px;
+}
+.mi-modal-title,
+.version-modal-title {
+    font-family: var(--font-title);
+    font-weight: normal;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    text-align: center;
+    text-shadow: 2px 2px 0 var(--black);
+}
+.mi-modal-title { font-size: 22px; }
+.mi-modal-text {
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+    color: var(--text-muted);
+}
+.mi-modal-actions { display: flex; gap: 10px; }
+.mi-modal-actions .mc-btn {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 13px;
+    line-height: 1.2;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* ===== Выбор версии ===== */
+.version-modal { max-width: 440px; }
+.version-modal-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 60px 28px 28px;
+}
+.version-modal-title { font-size: 24px; }
+.version-modal-subtitle {
+    margin-top: -10px;
+    font-family: var(--font-pixel);
+    font-size: 12px;
+    text-align: center;
+    color: var(--text-secondary);
+}
+.version-buttons { display: flex; flex-direction: column; gap: 12px; }
+.version-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    color: var(--text-primary);
+    text-decoration: none;
+    background: var(--bg-card);
+    border: 3px solid var(--black);
+    box-shadow: inset 2px 2px 0 #444, inset -2px -2px 0 #141414, 0 3px 0 rgba(0, 0, 0, 0.3);
+    transition: background-color .15s var(--ease), transform .15s var(--ease);
+}
+@media (hover: hover) {
+    .version-btn:hover { background: var(--border-color); transform: translateY(-1px); }
+}
+.version-btn:active { transform: translateY(1px); box-shadow: inset 2px 2px 0 #141414, inset -2px -2px 0 #444; }
+.version-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    background: var(--mc-green-dark);
+    border: 2px solid var(--black);
+    box-shadow: inset 2px 2px 0 var(--mc-green-light), inset -2px -2px 0 #1f3310;
+}
+.version-icon svg { width: 18px; height: 18px; fill: var(--text-primary); }
+.version-btn.old .version-icon {
+    background: var(--mc-gray-dark);
+    box-shadow: inset 2px 2px 0 var(--mc-gray-light), inset -2px -2px 0 #1e1e1e;
+}
+.version-info { display: flex; flex-direction: column; flex: 1; gap: 2px; min-width: 0; }
+.version-name {
+    font-family: var(--font-pixel);
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    text-shadow: 1px 1px 0 var(--black);
+}
+.version-date { font-family: var(--font-pixel); font-size: 11px; color: var(--text-secondary); }
+.version-badge {
+    flex-shrink: 0;
+    padding: 4px 8px;
+    font-family: var(--font-pixel);
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.5);
+    background: var(--mc-green);
+    border: 2px solid var(--black);
+    box-shadow: inset 2px 2px 0 var(--mc-green-light), inset -2px -2px 0 var(--mc-green-dark);
+}
+.version-badge.old {
+    background: var(--mc-gray);
+    box-shadow: inset 2px 2px 0 var(--mc-gray-light), inset -2px -2px 0 var(--mc-gray-dark);
+}
+
+/* ===== Секретный мем ===== */
+.meme-modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: min(90vw, 720px);
+    padding: 64px 20px 20px;
+}
+.meme-modal img {
+    display: block;
+    max-width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+/* ===== Узкие экраны ===== */
+@media (max-width: 600px) {
+    .modal-overlay { padding: 12px; }
+    .mi-modal-gif { height: 140px; }
+    .mi-modal-content { padding: 18px 14px; }
+    .mi-modal-title { font-size: 18px; }
+    .mi-modal-text { font-size: 12px; }
+    .mi-modal-actions { flex-direction: column; }
+    .version-modal-content { gap: 12px; padding: 60px 16px 18px; }
+    .version-modal-title { font-size: 20px; }
+    .version-btn { gap: 10px; padding: 12px; }
+    .version-icon { width: 32px; height: 32px; }
+    .version-name { font-size: 14px; }
+    .version-date { font-size: 10px; }
+    .meme-modal { padding: 60px 12px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .mi-modal, .version-modal, .meme-modal { transform: none; }
+}

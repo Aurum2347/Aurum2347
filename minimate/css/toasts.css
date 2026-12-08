@@ -1,0 +1,73 @@
+/* ===== Тосты «Достижение получено!» ===== */
+.toast-container {
+    position: fixed;
+    top: calc(var(--header-h, 60px) + 12px);
+    right: 12px;
+    z-index: 3000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    width: min(340px, calc(100vw - 24px));
+    pointer-events: none; /* тосты не перекрывают клики */
+}
+/* панель как у достижения: тёмная, с фаской и светлой рамкой */
+.toast {
+    --toast-accent: var(--mc-green-light);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 8px 14px 8px 8px;
+    color: var(--text-primary);
+    font-family: var(--font-pixel);
+    background: #212121;
+    border: 2px solid var(--black);
+    box-shadow:
+        inset 2px 2px 0 #555,
+        inset -2px -2px 0 #0d0d0d,
+        0 6px 18px rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    transform: translateX(calc(100% + 24px));
+    transition: transform .28s var(--ease-out), opacity .22s var(--ease);
+}
+.toast.visible { opacity: 1; transform: none; }
+.toast.leaving { transition-duration: .2s, .2s; }
+.toast--error { --toast-accent: #ff6b6b; }
+.toast--info { --toast-accent: var(--text-aqua); }
+/* иконка в «слоте предмета» */
+.toast-icon {
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    background: #8b8b8b;
+    box-shadow: inset 2px 2px 0 #373737, inset -2px -2px 0 var(--text-primary);
+}
+.toast-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--toast-accent);
+    filter: drop-shadow(1px 1px 0 rgba(0, 0, 0, 0.7));
+}
+.toast-body { display: flex; flex-direction: column; min-width: 0; line-height: 1.35; }
+.toast-title {
+    font-size: 13px;
+    color: var(--text-gold);
+    text-shadow: 2px 2px 0 #3f3f00;
+}
+.toast--error .toast-title { color: #ff8a8a; text-shadow: 2px 2px 0 #3f1010; }
+.toast--info .toast-title { color: var(--text-aqua); text-shadow: 2px 2px 0 #0f3f3f; }
+.toast-text {
+    font-size: 13px;
+    color: var(--text-primary);
+    text-shadow: 2px 2px 0 #3f3f3f;
+    overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+    .toast-container { right: 8px; width: calc(100vw - 16px); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .toast, .toast.visible { transform: none; }
+}
