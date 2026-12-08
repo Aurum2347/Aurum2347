@@ -50,7 +50,7 @@ window.WORKSHOP = {
       id: 'minimate', title: 'Minimate', kind: 'minecraft',
       summary: 'Галерея моих Minecraft-рендеров из Mine-imator: поиск, сортировка, случайная работа, RU и EN.',
       meta: '44 работы',
-      url: 'https://aurum2347.github.io/Minimate/', repo: 'https://github.com/Aurum2347/Minimate',
+      url: 'minimate/', repo: 'https://github.com/Aurum2347/Minimate',
       featured: {
         order: 2, visual: 'minimate', accent: '#d8b46a',
         lead: 'В Minecraft можно сделать больше, чем кажется. Здесь собраны мои эксперименты со светом, композицией и атмосферой.',
