@@ -1,21 +1,205 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0c0d"><meta name="description" content="Aurum2347 — Minecraft-рендеры в Minimate, программы, игры и разные эксперименты. Telegram-канал и портфолио."><meta property="og:title" content="Aurum2347 — создание, код, Minecraft"><meta property="og:description" content="Minimate, Playly и другие проекты Aurum2347"><title>Aurum2347 — цифровая мастерская</title>
-<link rel="preconnect" href="https://raw.githubusercontent.com"><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aurum2347 — цифровая мастерская</title>
+<meta name="description" content="Aurum2347 — цифровая мастерская: приложения, игры, веб-инструменты, Minecraft-рендеры и эксперименты. Playly, Minimate, Memora, Square и другие проекты.">
+<meta name="theme-color" content="#0d0e0f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aurum2347 — цифровая мастерская">
+<meta property="og:description" content="Приложения, игры, веб-инструменты, Minecraft-рендеры и эксперименты.">
+<meta property="og:image" content="https://aurum2347.dev/assets/renders/campfire-cave-rest-1600.webp">
+<meta property="og:url" content="https://aurum2347.dev/">
+<link rel="canonical" href="https://aurum2347.dev/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/sections.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/data.js" defer></script>
+<script src="js/icons.js" defer></script>
+<script src="js/stands.js" defer></script>
+<script src="js/main.js" defer></script>
 </head>
 <body>
-<div id="progress" aria-hidden="true"></div><a class="skip" href="#main">К содержимому</a>
-<header class="site-header" id="top"><div class="nav-shell"><a class="wordmark" href="#top" aria-label="Aurum2347, главная">aurum<span>2347</span><i aria-hidden="true">.</i></a><nav class="desktop-nav" aria-label="Главное меню"><a href="#minimate">Minimate</a><a href="#playly">Playly</a><a href="#projects">Проекты</a><a href="#about">Обо мне</a></nav><div class="header-actions"><button class="search-trigger" id="searchOpen" type="button" aria-label="Быстрый поиск по сайту">Поиск <kbd>Ctrl K</kbd></button><a class="nav-tg" href="https://t.me/aurums2347" target="_blank" rel="noopener noreferrer">Telegram-канал <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню"><span></span><span></span></button></div></div><nav class="mobile-nav" id="mobileMenu" hidden aria-label="Мобильное меню"><a href="#minimate">Minimate</a><a href="#playly">Playly</a><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="https://t.me/aurums2347" target="_blank" rel="noopener noreferrer">Мой Telegram-канал ↗</a></nav></header>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="header" id="header">
+  <div class="wrap header-row">
+    <a class="wordmark" href="#top" aria-label="Aurum2347, наверх">aurum<b>2347</b><i aria-hidden="true">.</i></a>
+    <nav class="nav" id="nav" aria-label="Разделы">
+      <a href="#featured">Избранное</a>
+      <a href="#renders">Рендеры</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contact">Связь</a>
+    </nav>
+    <button class="find" id="findOpen" type="button" aria-label="Найти проект или раздел" aria-keyshortcuts="Control+K">
+      <span>Найти</span><kbd>Ctrl K</kbd>
+    </button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span><span></span></button>
+  </div>
+</header>
+
 <main id="main">
-<section class="hero shell" aria-labelledby="hero-title"><div class="hero-intro"><div class="hero-eyebrow"><span class="live-indicator"></span> AURUM2347 <span class="eyebrow-rule"></span> САЙТ-ПОРТФОЛИО</div><h1 id="hero-title">Делаю вещи,<br>которые <em>хочется</em><br>открыть.</h1><p class="hero-lead">Привет, я Aurum. Создаю атмосферные Minecraft-рендеры, приложения и небольшие игры. Здесь собрал то, чем хочу поделиться.</p><div class="hero-buttons"><a class="button button-white magnet" href="https://t.me/aurums2347" target="_blank" rel="noopener noreferrer"><span class="button-copy"><strong>Мой Telegram-канал</strong><small>Новые работы и новости</small></span><span class="button-arrow">↗</span></a><a class="button button-outline magnet" href="https://aurum2347.github.io/Minimate/" target="_blank" rel="noopener noreferrer"><span class="button-copy"><strong>Открыть Minimate</strong><small>Галерея Minecraft-рендеров</small></span><span class="button-arrow">↗</span></a></div><div class="hero-bottom"><span><span class="hero-cross">✳</span> 3D / DESIGN / CODE</span><a href="#minimate" class="scroll-hint">Листай вниз <span>↓</span></a></div></div><div class="hero-visual" id="heroVisual"><div class="hero-image-frame"><img class="hero-img active" data-scene-image="0" src="assets/campfire-cave-rest.webp" data-remote="campfire-cave-rest.webp" alt="Майнкрафт-рендер: привал у костра в пещере" fetchpriority="high"><img class="hero-img" data-scene-image="1" src="assets/bread-evening.webp" data-remote="bread-evening.webp" alt="Майнкрафт-рендер: хлебный вечер"><img class="hero-img" data-scene-image="2" src="assets/deep-night.webp" data-remote="deep-night.webp" alt="Майнкрафт-рендер: глубокая ночь"><div class="hero-shade"></div><div class="hero-visual-top"><span class="tiny-circle"></span> ВЫБРАННОЕ ИЗ MINIMATE <span>001 / 003</span></div><div class="hero-image-title"><span>СЦЕНА <span id="sceneNum">01</span> / 03</span><strong id="sceneTitle">Привал у костра</strong></div></div><div class="scene-controls"><button id="scenePrev" aria-label="Предыдущий рендер">←</button><div class="scene-pips" id="scenePips" role="group" aria-label="Выбор рендера"><button class="active" data-scene="0" aria-label="Привал у костра" aria-pressed="true"></button><button data-scene="1" aria-label="Хлебный вечер" aria-pressed="false"></button><button data-scene="2" aria-label="Глубокая ночь" aria-pressed="false"></button></div><button id="sceneNext" aria-label="Следующий рендер">→</button><button class="visual-expand" id="heroExpand">Развернуть ↗</button></div></div></section>
-<div class="divider-band"><div class="shell band-inner"><span>НЕ ТОЛЬКО КОД</span><span>СВЕТ • АТМОСФЕРА • ИДЕИ</span><span>НЕБОЛЬШАЯ ЦИФРОВАЯ МАСТЕРСКАЯ</span></div></div>
-<section id="minimate" class="shell section minimate-section"><div class="section-heading reveal"><div><p class="section-index">01 / РЕНДЕРЫ</p><h2>Миры из <span>блоков</span><br>и света.</h2></div><div class="section-aside"><p>В Minecraft можно сделать больше, чем кажется. Экспериментирую со светом, композицией и атмосферой в Mine-imator.</p><a class="inline-link" href="https://aurum2347.github.io/Minimate/" target="_blank" rel="noopener noreferrer">Перейти в Minimate <span>↗</span></a></div></div><div class="render-gallery"><button class="render-large reveal" data-lightbox="0" aria-label="Увеличить Привал у костра"><img src="assets/campfire-cave-rest.webp" data-remote="campfire-cave-rest.webp" alt="Привал у костра"><span class="image-hover-label">Открыть изображение ↗</span><span class="render-label"><b>01</b> Привал у костра</span></button><div class="render-stack"><button class="render-mini reveal" data-lightbox="1" aria-label="Увеличить Хлебный вечер"><img src="assets/bread-evening.webp" data-remote="bread-evening.webp" alt="Хлебный вечер" loading="lazy"><span class="image-hover-label">Открыть ↗</span><span class="render-label"><b>02</b> Хлебный вечер</span></button><button class="render-mini reveal" data-lightbox="2" aria-label="Увеличить Глубокая ночь"><img src="assets/deep-night.webp" data-remote="deep-night.webp" alt="Глубокая ночь" loading="lazy"><span class="image-hover-label">Открыть ↗</span><span class="render-label"><b>03</b> Deep Night</span></button></div></div><div class="gallery-footer"><span>3 СЦЕНЫ ИЗ МОЕЙ КОЛЛЕКЦИИ</span><a href="https://aurum2347.github.io/Minimate/" target="_blank" rel="noopener noreferrer">Больше работ в Minimate ↗</a></div></section>
-<section class="playly-backdrop" id="playly"><div class="shell section"><div class="section-heading reveal"><div><p class="section-index">02 / ПРИЛОЖЕНИЕ</p><h2>Знакомься,<br><span>Playly.</span></h2></div><div class="section-aside"><p>Мой музыкальный плеер для локальных файлов. Без лишнего, без интернета для прослушивания и с интерфейсом, который приятно открывать.</p><a class="inline-link" href="https://aurum2347.github.io/Playly/" target="_blank" rel="noopener noreferrer">О проекте Playly ↗</a></div></div><div class="playly-showcase reveal"><div class="playly-screen"><div class="fake-appbar"><span class="traffic"><i></i><i></i><i></i></span><span id="playlyFilename">playly / nowplaying.png</span><button id="playlyExpand" aria-label="Развернуть скриншот Playly">↗</button></div><div class="playly-preview"><img id="playlyPreview" src="assets/playly-nowplaying.png" data-remote="playly-nowplaying.png" alt="Экран воспроизведения музыкального плеера Playly"></div></div><aside class="playly-side"><p>ПОСМОТРИ ИНТЕРФЕЙС</p><h3>Нажимай.<br>Исследуй.</h3><div class="playly-options" id="playlyOptions"><button class="is-active" data-playly="0" aria-pressed="true"><span>01</span> Сейчас играет <span>↗</span></button><button data-playly="1" aria-pressed="false"><span>02</span> Главная <span>↗</span></button><button data-playly="2" aria-pressed="false"><span>03</span> Профиль <span>↗</span></button><button data-playly="3" aria-pressed="false"><span>04</span> Мини-плеер <span>↗</span></button></div><a class="playly-cta" href="https://aurum2347.github.io/Playly/" target="_blank" rel="noopener noreferrer">Посмотреть Playly <span>↗</span></a></aside></div></div></section>
-<section class="shell section projects-section" id="projects"><div class="section-heading reveal"><div><p class="section-index">03 / ЭКСПЕРИМЕНТЫ</p><h2>И ещё кое-что.</h2></div><div class="section-aside"><p>То, что делаю ради пользы, интереса или просто потому, что захотелось попробовать.</p></div></div><div class="project-tools"><div class="filter-controls" role="group" aria-label="Категории проектов"><button class="is-active" data-filter="all" aria-pressed="true">Все <span>06</span></button><button data-filter="app" aria-pressed="false">Приложения</button><button data-filter="game" aria-pressed="false">Игры</button><button data-filter="other" aria-pressed="false">Другое</button></div><label class="project-search"><span aria-hidden="true">⌕</span><input id="projectSearch" type="search" placeholder="Найти проект..." aria-label="Найти проект"></label></div><div class="projects-grid" id="projectGrid"><a class="project-card reveal" data-category="game" data-terms="square игра квадрат bullet hell" href="https://aurum2347.github.io/square/" target="_blank" rel="noopener noreferrer"><div class="project-card-head"><span>01 / ИГРА</span><span class="arrow-icon">↗</span></div><div class="square-visual" aria-hidden="true"><i class="square-character"></i><i class="square-hazard"></i><i class="square-hazard second"></i></div><h3>Square</h3><p>25 уровней, боссы и маленький квадрат, которому нужно выжить. Запускается в браузере.</p><span class="card-foot">ИГРАТЬ <span>↗</span></span></a><a class="project-card reveal" data-category="app" data-terms="memora заметки приложение" href="https://github.com/Aurum2347/Memora" target="_blank" rel="noopener noreferrer"><div class="project-card-head"><span>02 / ПРИЛОЖЕНИЕ</span><span class="arrow-icon">↗</span></div><div class="project-glyph glyph-memora" aria-hidden="true">m<span>.</span></div><h3>Memora</h3><p>Заметки в формате небольших постов. Простое место для идей.</p><span class="card-foot">НА GITHUB <span>↗</span></span></a><a class="project-card reveal" data-category="app" data-terms="justconvert mp4 аудио конвертер" href="https://aurum2347.github.io/JustConvert" target="_blank" rel="noopener noreferrer"><div class="project-card-head"><span>03 / ИНСТРУМЕНТ</span><span class="arrow-icon">↗</span></div><div class="project-glyph glyph-convert" aria-hidden="true">↔</div><h3>JustConvert</h3><p>Быстро достать аудио из видео. Просто перетащи файл.</p><span class="card-foot">ОТКРЫТЬ <span>↗</span></span></a><a class="project-card reveal" data-category="other" data-terms="теоретический minecraft механики" href="https://aurum2347.github.io/Theoretical-thoughts/" target="_blank" rel="noopener noreferrer"><div class="project-card-head"><span>04 / MINECRAFT</span><span class="arrow-icon">↗</span></div><div class="project-glyph glyph-theory" aria-hidden="true">[ ? ]</div><h3>Теоретический Minecraft</h3><p>Разбираю интересные механики знакомой игры. Пока на паузе.</p><span class="card-foot">ЧИТАТЬ <span>↗</span></span></a><a class="project-card reveal" data-category="other" data-terms="что то something 3d эксперимент" href="https://aurum2347.github.io/something/" target="_blank" rel="noopener noreferrer"><div class="project-card-head"><span>05 / 3D</span><span class="arrow-icon">↗</span></div><div class="project-glyph glyph-something" aria-hidden="true">?</div><h3>Что то?</h3><p>Небольшой 3D-эксперимент без особого смысла. Зато любопытно.</p><span class="card-foot">ПОСМОТРЕТЬ <span>↗</span></span></a><a class="project-card reveal" data-category="other" data-terms="coal уголь шутка эксперимент" href="https://aurum2347.github.io/coal" target="_blank" rel="noopener noreferrer"><div class="project-card-head"><span>06 / ШУТКА</span><span class="arrow-icon">↗</span></div><div class="project-glyph glyph-coal" aria-hidden="true">◆</div><h3>Coal</h3><p>Сайт, на котором можно активировать уголь. Да, буквально.</p><span class="card-foot">АКТИВИРОВАТЬ <span>↗</span></span></a></div><p id="noResults" class="no-results" hidden>Ничего не нашлось. Попробуй другой запрос.</p></section>
-<section class="shell section about-section" id="about"><div class="about-grid"><div class="reveal"><p class="section-index">04 / ЗНАКОМСТВО</p><h2>За всем этим<br><span>просто я.</span></h2></div><div class="about-copy reveal"><p>Я Aurum2347. Учусь на разработчика ПО, пишу приложения, придумываю игры и иногда зависаю в Mine-imator, пока не поймаю нужный свет.</p><p>Не стараюсь делать всё в одном стиле. Мне нравится, когда у каждого проекта свой характер.</p><div class="about-chips"><span>РАЗРАБОТКА</span><span>RENDER / 3D</span><span>ЭКСПЕРИМЕНТЫ</span></div></div></div></section>
-<section class="shell contact-section" id="contact"><p class="section-index">05 / НА СВЯЗИ</p><div class="contact-heading"><h2>Не теряйся<span>.</span></h2><p>Публикую новые работы и делюсь тем, что делаю. Заходи, если интересно.</p></div><div class="contact-grid"><a class="contact-primary magnet" href="https://t.me/aurums2347" target="_blank" rel="noopener noreferrer"><span>TELEGRAM-КАНАЛ</span><strong>Подписаться</strong><span class="contact-arrow">↗</span></a><a class="contact-secondary" href="https://t.me/aurum2347" target="_blank" rel="noopener noreferrer"><span>ЛИЧНЫЕ СООБЩЕНИЯ</span><strong>Написать мне</strong><span class="contact-arrow">↗</span></a></div></section>
-</main><footer class="site-footer shell"><span>© <span id="year">2026</span> AURUM2347</span><div><a href="https://github.com/Aurum2347" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.tiktok.com/@aurum2347" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="https://www.youtube.com/@aurumm2347" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div><a href="#top">Наверх ↑</a></footer>
-<dialog class="lightbox" id="lightbox" aria-label="Просмотр изображения"><button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">×</button><img id="lightboxImage" alt=""><div class="lightbox-footer"><button id="lightboxPrev" aria-label="Предыдущий рендер">←</button><span id="lightboxCaption"></span><button id="lightboxNext" aria-label="Следующий рендер">→</button></div></dialog>
-<dialog class="quicksearch" id="quicksearch" aria-label="Быстрый поиск"><div class="quicksearch-top"><span>⌕</span><input id="quickInput" type="search" placeholder="Куда отправимся?" aria-label="Поиск разделов и проектов" autocomplete="off"><button id="quickClose" aria-label="Закрыть поиск">ESC</button></div><div id="quickResults" class="quick-results"></div><div class="quick-bottom">НАЧНИ ВВОДИТЬ ИЛИ ВЫБЕРИ РАЗДЕЛ</div></dialog>
-</body></html>
+
+  <!-- ВСТУПЛЕНИЕ -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <p class="hero-kicker mono"><span class="dot" aria-hidden="true"></span>Aurum2347 — цифровая мастерская</p>
+      <h1 id="hero-title" class="hero-title">Делаю вещи,<br>которые <em>хочется</em><br>открыть.</h1>
+
+      <figure class="lamp" id="lamp" aria-label="Рендер «Привал у костра». Наведи курсор, чтобы посветить.">
+        <img class="lamp-base" src="assets/renders/campfire-cave-rest-1600.webp" srcset="assets/renders/campfire-cave-rest-720.webp 720w, assets/renders/campfire-cave-rest-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="900" alt="Minecraft-рендер «Привал у костра»: персонаж сидит у костра в пещере." fetchpriority="high">
+        <img class="lamp-lit" src="assets/renders/campfire-cave-rest-1600.webp" srcset="assets/renders/campfire-cave-rest-720.webp 720w, assets/renders/campfire-cave-rest-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="900" alt="" aria-hidden="true">
+        <figcaption class="lamp-cap mono">
+          <span>Привал у костра</span>
+          <span>Mine-imator · 2025</span>
+        </figcaption>
+      </figure>
+
+      <div class="hero-intro">
+        <p class="hero-lead">Привет, я Aurum. Делаю приложения, игры, веб-инструменты, Minecraft-рендеры и анимации. Иногда ради пользы, иногда просто потому, что стало интересно.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#featured">Смотреть работы <span aria-hidden="true">↓</span></a>
+          <a class="btn" href="https://t.me/aurums2347" target="_blank" rel="noopener"><span data-icon="telegram"></span>Telegram-канал <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <p class="crafts" aria-label="Чем я занимаюсь">
+        <a href="#catalog" data-filter-link="app">приложения</a>
+        <a href="#catalog" data-filter-link="game">игры</a>
+        <a href="#catalog" data-filter-link="tool">веб-инструменты</a>
+        <a href="#renders">рендеры</a>
+        <a href="#catalog" data-filter-link="minecraft">Minecraft</a>
+        <a href="#about">дизайн</a>
+        <a href="#catalog" data-filter-link="experiment">эксперименты</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ИЗБРАННОЕ -->
+  <section class="section featured" id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-num mono">01</p>
+        <h2 id="featured-title">Избранное</h2>
+        <p class="sec-note">Не стараюсь делать всё в одном стиле. Мне нравится, когда у каждого проекта свой характер.</p>
+      </header>
+      <div class="stands" id="stands"></div>
+    </div>
+  </section>
+
+  <!-- РЕНДЕРЫ -->
+  <section class="section renders" id="renders" aria-labelledby="renders-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-num mono">02</p>
+        <h2 id="renders-title">Свет. Атмосфера. Идеи.</h2>
+        <p class="sec-note">Избранные Minecraft-рендеры. Собираю сцены в Mine-imator и долго ловлю нужный свет. <a class="link" href="https://aurum2347.github.io/Minimate/" target="_blank" rel="noopener">Все работы в Minimate&nbsp;↗</a></p>
+      </header>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- КАТАЛОГ -->
+  <section class="section catalog" id="catalog" aria-labelledby="catalog-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-num mono">03</p>
+        <h2 id="catalog-title">Каталог мастерской</h2>
+        <p class="sec-note">Всё, что можно открыть: полезное, странное и сделанное ради эксперимента.</p>
+      </header>
+      <div class="cat-tools">
+        <div class="filters" id="filters" role="group" aria-label="Тип проекта"></div>
+        <label class="cat-search">
+          <span class="visually-hidden">Найти в каталоге</span>
+          <input id="catSearch" type="search" placeholder="Найти в каталоге" autocomplete="off" spellcheck="false">
+        </label>
+      </div>
+      <ol class="ledger" id="ledger" aria-live="polite"></ol>
+      <p class="ledger-empty" id="ledgerEmpty" hidden>Ничего не нашлось. Попробуй другое слово или <button type="button" class="link" id="ledgerReset">сбрось фильтр</button>.</p>
+      <noscript><p class="sec-note">Каталог показывается с включённым JavaScript. Все проекты есть на <a class="link" href="https://github.com/Aurum2347">GitHub</a>.</p></noscript>
+    </div>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <header class="sec-head about-head">
+        <p class="sec-num mono">04</p>
+        <h2 id="about-title">За всем этим —<br>просто я.</h2>
+      </header>
+
+      <div class="about-me">
+        <img class="avatar" src="assets/img/avatar.jpg" width="640" height="640" alt="Аватар Aurum2347" loading="lazy">
+        <p>Я Aurum2347. Учусь на разработчика ПО, пишу приложения, придумываю игры и иногда зависаю в Mine-imator, пока не поймаю нужный свет.</p>
+        <p>Мастерская — это место, куда я складываю всё, чем хочу поделиться: готовые программы, маленькие инструменты, рендеры и эксперименты, которые просто было интересно попробовать.</p>
+      </div>
+
+      <ol class="principles">
+        <li><span class="mono">i</span><strong>Не только код.</strong> Приложения, игры, рендеры, анимации и дизайн — для меня это одна мастерская.</li>
+        <li><span class="mono">ii</span><strong>У каждого проекта свой характер.</strong> Своя палитра, свой шрифт, своё настроение.</li>
+        <li><span class="mono">iii</span><strong>Не всё обязано быть серьёзным.</strong> Сайт, где можно активировать уголь, тоже имеет право на жизнь.</li>
+        <li><span class="mono">iv</span><strong>Красиво и удобно.</strong> Вещь должно хотеться открыть, а пользоваться ей должно быть просто.</li>
+      </ol>
+
+      <dl class="crafts-list">
+        <div><dt>Разработка</dt><dd>Приложения для Windows, Linux и Android, веб-инструменты, боты.</dd><dd class="mono">TypeScript · JavaScript · Python · C++ · C# · Rust</dd></div>
+        <div><dt>Игры</dt><dd>Браузерные игры и небольшие игровые эксперименты.</dd><dd class="mono">HTML · JS · C++</dd></div>
+        <div><dt>Minecraft и 3D</dt><dd>Рендеры и анимации: свет, композиция, атмосфера.</dd><dd class="mono">Mine-imator · Blender</dd></div>
+        <div><dt>Дизайн</dt><dd>Интерфейсы, графика, пиксель-арт и обработка.</dd><dd class="mono">Figma · Krita · Aseprite · Lightroom</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- СВЯЗЬ -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-num mono">05</p>
+        <h2 id="contact-title">Не теряйся.</h2>
+        <p class="sec-note">Публикую новые работы и делюсь тем, что делаю. Заходи, если интересно.</p>
+      </header>
+      <ul class="contacts" id="contacts"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <span class="mono">© <span id="year">2026</span> Aurum2347</span>
+    <nav aria-label="Сайты мастерской">
+      <a href="playly/">Playly</a>
+      <a href="https://aurum2347.github.io/Minimate/" target="_blank" rel="noopener">Minimate ↗</a>
+      <a href="https://github.com/Aurum2347" target="_blank" rel="noopener"><span data-icon="github"></span>GitHub ↗</a>
+    </nav>
+    <a class="mono" href="#top">Наверх ↑</a>
+  </div>
+</footer>
+
+<!-- Просмотр рендера -->
+<dialog class="viewer" id="viewer" aria-label="Просмотр рендера">
+  <figure>
+    <img id="viewerImg" alt="">
+    <figcaption><span id="viewerCap"></span><span class="mono" id="viewerMeta"></span></figcaption>
+  </figure>
+  <button class="v-btn v-close" id="viewerClose" type="button" aria-label="Закрыть">×</button>
+  <button class="v-btn v-prev" id="viewerPrev" type="button" aria-label="Предыдущий рендер">←</button>
+  <button class="v-btn v-next" id="viewerNext" type="button" aria-label="Следующий рендер">→</button>
+</dialog>
+
+<!-- Быстрый переход -->
+<dialog class="finder" id="finder" aria-label="Быстрый переход">
+  <div class="finder-top">
+    <input id="finderInput" type="search" placeholder="Проект, рендер или раздел…" autocomplete="off" spellcheck="false" aria-controls="finderList" aria-label="Что найти">
+    <kbd>Esc</kbd>
+  </div>
+  <ul class="finder-list" id="finderList" role="listbox" aria-label="Результаты"></ul>
+  <p class="finder-hint mono">↑ ↓ выбрать · Enter открыть</p>
+</dialog>
+</body>
+</html>
